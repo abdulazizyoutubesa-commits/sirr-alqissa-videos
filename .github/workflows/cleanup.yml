@@ -1,0 +1,19 @@
+name: Clean video branches after Metricool copied them
+# Metricool stores its own copy of every scheduled video (static.metricool.com).
+# scripts/cleanup.py deletes an ep-*/story-* branch only after verifying that copy
+# exists and the post is at least 3 days old; everything else is kept.
+on:
+  schedule:
+    - cron: "37 1 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: git fetch origin '+refs/heads/*:refs/remotes/origin/*'
+      - run: python3 scripts/cleanup.py
