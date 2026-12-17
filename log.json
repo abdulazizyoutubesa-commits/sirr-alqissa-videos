@@ -1,0 +1,13 @@
+{
+  "note": "Published history of the channel سرّ القصة. The daily tasks read this to avoid repeats and append one entry after each publish.",
+  "episodes": [
+    {"date": "2026-12-14", "topic": "ماري سيليست", "slug": "Mary Celeste", "branch": "ep-001-mary-celeste"},
+    {"date": "2026-12-15", "topic": "مدينة إرم ذات العماد / أوبار المفقودة", "slug": "Lost City of Ubar", "branch": "ep-20261215-lost-city-of-ubar-v3"},
+    {"date": "2026-12-16", "topic": "حادثة ممر دياتلوف", "slug": "Dyatlov Pass", "branch": "ep-20261216-dyatlov-pass"},
+    {"date": "2026-12-17", "topic": "مستعمرة روانوك المفقودة", "slug": "Roanoke Lost Colony", "branch": "ep-20261217-roanoke-lost-colony", "structure": "الحكاية", "youtube_long": "https://www.youtube.com/watch?v=sVxy2EycODw"},
+    {"date": "2026-12-18", "topic": "مخطوطة فوينتش", "slug": "Voynich Manuscript", "branch": "ep-20261218-voynich-manuscript", "structure": "ملف القضية", "hook": "سؤال مباشر", "style": "qamar", "prepared": "2026-12-17"}
+  ],
+  "stories": [
+    {"date": "2026-12-17", "seed": 0, "title": "إشارة من البحر", "slug": "Signal From The Sea", "ending": "غامضة مفتوحة", "voice": "راوي", "branch": "story-20261217-signal-from-the-sea"}
+  ]
+}
