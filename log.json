@@ -1,63 +1,82 @@
 {
-  "note": "Published history of the channel سرّ القصة. The daily tasks read this to avoid repeats and append one entry after each publish.",
-  "episodes": [
-    {
-      "date": "2026-12-14",
-      "topic": "ماري سيليست",
-      "slug": "Mary Celeste",
-      "branch": "ep-001-mary-celeste"
-    },
-    {
-      "date": "2026-12-15",
-      "topic": "مدينة إرم ذات العماد / أوبار المفقودة",
-      "slug": "Lost City of Ubar",
-      "branch": "ep-20261215-lost-city-of-ubar-v3"
-    },
-    {
-      "date": "2026-12-16",
-      "topic": "حادثة ممر دياتلوف",
-      "slug": "Dyatlov Pass",
-      "branch": "ep-20261216-dyatlov-pass"
-    },
-    {
-      "date": "2026-12-17",
-      "topic": "مستعمرة روانوك المفقودة",
-      "slug": "Roanoke Lost Colony",
-      "branch": "ep-20261217-roanoke-lost-colony",
-      "structure": "الحكاية",
-      "youtube_long": "https://www.youtube.com/watch?v=sVxy2EycODw",
-      "media_copies": [
-        "https://static.metricool.com/planner/202612/8875676-file-14807149099073825933.mp4",
-        "https://static.metricool.com/planner/202612/8875676-file-2215551707923760239.mp4"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "topic": "مخطوطة فوينتش",
-      "slug": "Voynich Manuscript",
-      "branch": "ep-20261218-voynich-manuscript",
-      "structure": "ملف القضية",
-      "hook": "سؤال مباشر",
-      "style": "qamar",
-      "prepared": "2026-12-17",
-      "media_copies": [
-        "https://static.metricool.com/planner/202612/8875676-file-5278298168007488837.mp4",
-        "https://static.metricool.com/planner/202612/8875676-file-3618154701614166494.mp4"
-      ]
-    }
-  ],
-  "stories": [
-    {
-      "date": "2026-12-17",
-      "seed": 0,
-      "title": "إشارة من البحر",
-      "slug": "Signal From The Sea",
-      "ending": "غامضة مفتوحة",
-      "voice": "راوي",
-      "branch": "story-20261217-signal-from-the-sea",
-      "media_copies": [
-        "https://static.metricool.com/planner/202612/8875676-file-13183351350981814926.mp4"
-      ]
-    }
-  ]
+ "note": "Published history of the channel سرّ القصة. The daily tasks read this to avoid repeats and append one entry after each publish.",
+ "episodes": [
+  {
+   "date": "2026-12-14",
+   "topic": "ماري سيليست",
+   "slug": "Mary Celeste",
+   "branch": "ep-001-mary-celeste"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "مدينة إرم ذات العماد / أوبار المفقودة",
+   "slug": "Lost City of Ubar",
+   "branch": "ep-20261215-lost-city-of-ubar-v3"
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "حادثة ممر دياتلوف",
+   "slug": "Dyatlov Pass",
+   "branch": "ep-20261216-dyatlov-pass"
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "مستعمرة روانوك المفقودة",
+   "slug": "Roanoke Lost Colony",
+   "branch": "ep-20261217-roanoke-lost-colony",
+   "structure": "الحكاية",
+   "youtube_long": "https://www.youtube.com/watch?v=sVxy2EycODw",
+   "media_copies": [
+    "https://static.metricool.com/planner/202612/8875676-file-14807149099073825933.mp4",
+    "https://static.metricool.com/planner/202612/8875676-file-2215551707923760239.mp4"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "topic": "مخطوطة فوينتش",
+   "slug": "Voynich Manuscript",
+   "branch": "ep-20261218-voynich-manuscript",
+   "structure": "ملف القضية",
+   "hook": "سؤال مباشر",
+   "style": "qamar",
+   "prepared": "2026-12-17",
+   "media_copies": [
+    "https://static.metricool.com/planner/202612/8875676-file-5278298168007488837.mp4",
+    "https://static.metricool.com/planner/202612/8875676-file-3618154701614166494.mp4"
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "date": "2026-12-17",
+   "seed": 0,
+   "title": "إشارة من البحر",
+   "slug": "Signal From The Sea",
+   "ending": "غامضة مفتوحة",
+   "voice": "راوي",
+   "branch": "story-20261217-signal-from-the-sea",
+   "media_copies": [
+    "https://static.metricool.com/planner/202612/8875676-file-13183351350981814926.mp4"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "seed": 1,
+   "title": "الناقة الشاردة",
+   "summary": "ولد في قرية طين بنجد سنة القحط يلحق ناقة غريبة بلا راعي، فتدله على بير قديمة مطمورة تنقذ القرية من الرحيل.",
+   "slug": "The Stray Camel",
+   "ending": "دافئة عاطفية",
+   "voice": "متكلم (أنا)",
+   "style": "aaj",
+   "branch": "story-20261218-the-stray-camel",
+   "metricool": [
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=7527483665423025674",
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=5805463293337880524",
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=7902545529823514357"
+   ],
+   "media_copies": [
+    "https://static.metricool.com/planner/202612/8875676-file-4496315395006122270.mp4"
+   ]
+  }
+ ]
 }
