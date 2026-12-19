@@ -1,8 +1,12 @@
 {
   "note": "Written weekly by the review task from Metricool analytics; read by the daily tasks. Times are Asia/Riyadh HH:MM.",
-  "updated": "2026-12-17",
-  "times": {"long_youtube": "16:00", "short_youtube": "20:00", "short_tiktok": "20:15", "short_instagram": "20:30",
-            "story_youtube": "22:00", "story_tiktok": "22:15", "story_instagram": "22:30"},
+  "updated": "2026-12-19",
+  "times": {"long_youtube": "16:00", "short_youtube": "18:00", "short_tiktok": "18:15", "short_instagram": "18:30",
+            "story_youtube": "20:00", "story_tiktok": "20:15", "story_instagram": "20:30"},
   "favour_themes": [],
-  "notes": []
+  "notes": [
+    "افتح الـShort بفعل بشري غريب ومحسوس يشوفه المشاهد في خياله (مثل: قطعوا خيمتهم من الداخل وهربوا في الثلج) — هذا الخطّاف جاب أعلى مشاهدات تيك توك هالأسبوع (دياتلوف 592 مقابل أوبار 133).",
+    "خلّ أول سطر في وصف تيك توك وإنستقرام نفس الخطّاف المحسوس + سؤال مباشر للمشاهد، وبعده سطر الإفصاح والهاشتاقات كالعادة.",
+    "البيانات لسه قليلة (أول أسبوع): استمر في تنويع البُنى والخطّافات ونهايات القصص عشان نقدر نقارن الأسبوع الجاي."
+  ]
 }
