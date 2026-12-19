@@ -100,6 +100,25 @@
    "media_copies": [
     "https://static.metricool.com/planner/202612/8875676-file-4496315395006122270.mp4"
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "seed": 2,
+   "title": "الراكب الصامت",
+   "summary": "سوّاق تاكسي على طريق الدمام يركب معه شيبة ما يتكلم ويدفع بريالات عمرها خمسين سنة، ويتضح إنه جامع عملات كان يتابع مزاد بسماعة تحت شماغه.",
+   "slug": "The Silent Passenger",
+   "ending": "تفسير منطقي ذكي",
+   "voice": "مخاطَب (تخيّل إنك)",
+   "style": "qamar",
+   "branch": "story-20261219-the-silent-passenger",
+   "metricool": [
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-3899388793702562417",
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=1117977921135987421",
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=2744262738084841824"
+   ],
+   "media_copies": [
+    "https://static.metricool.com/planner/202612/8875676-file-6114449489465787621.mp4"
+   ]
   }
  ]
 }
