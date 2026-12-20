@@ -152,15 +152,16 @@
       "ending": "طريفة خفيفة",
       "voice": "يبدأ من اللحظة الأخيرة ثم «قبل ثلاث أيام»",
       "style": "jamr",
-      "branch": "story-20261220-the-sixty-year-fine",
+      "branch": "story-20261220-the-sixty-year-fine-v2",
       "metricool": [
         "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-4562982392227346166",
         "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=7600891191372892798",
         "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-4895996128637794055"
       ],
       "media_copies": [
-        "https://static.metricool.com/planner/202612/8875676-file-15317439186782132561.mp4"
-      ]
+        "https://static.metricool.com/planner/202612/8875676-file-11567300398431114167.mp4"
+      ],
+      "audio": "voice only (ambient bed removed at user request)"
     }
   ]
 }
