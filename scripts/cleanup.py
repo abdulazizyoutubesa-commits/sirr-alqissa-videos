@@ -25,11 +25,17 @@ def copy_ok(url):
         print("   copy check failed:", url, e)
         return False
 
+import pathlib
+pending_text = " ".join(p.read_text(encoding="utf-8") for p in pathlib.Path("yt-jobs/pending").glob("*.json")) \
+    if pathlib.Path("yt-jobs/pending").is_dir() else ""
+
 for e in log.get("episodes", []) + log.get("stories", []):
     b = e.get("branch")
     if not b or b not in remote or not (b.startswith("ep-") or b.startswith("story-")):
         continue
     why = []
+    if b in pending_text:
+        why.append("a YouTube upload job still uses this branch")
     copies = e.get("media_copies") or []
     if not copies:
         why.append("no media_copies in log")
