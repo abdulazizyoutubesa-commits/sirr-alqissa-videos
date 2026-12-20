@@ -89,7 +89,14 @@
       "media_copies": [
         "https://static.metricool.com/planner/202612/8875676-file-13951004270815713565.mp4",
         "https://static.metricool.com/planner/202612/8875676-file-7560892646029978756.mp4"
-      ]
+      ],
+      "note": "Metricool posts failed (account limit); YouTube long+short queued in yt-jobs (own API publisher)",
+      "youtube": {
+        "jobs": [
+          "20261220-oak-island-long",
+          "20261220-oak-island-short"
+        ]
+      }
     }
   ],
   "stories": [
@@ -159,9 +166,18 @@
         "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-4895996128637794055"
       ],
       "media_copies": [
-        "https://static.metricool.com/planner/202612/8875676-file-10533606908464081086.mp4"
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2823f13bc763acbf489e02"
       ],
-      "audio": "voice + light per-scene sfx (ambient bed removed at user request)"
+      "audio": "voice + light per-scene sfx (ambient bed removed at user request)",
+      "youtube": {
+        "url": "https://www.youtube.com/watch?v=Ebd4gtE7Zc8",
+        "via": "buffer (test)"
+      },
+      "buffer": [
+        "6b2824031ade8fa540b772a2",
+        "6b282405d041768ecbcf3118"
+      ],
+      "note": "Metricool posts failed (account limit); YouTube + Instagram published via Buffer on 2026-12-20 ~21:52"
     }
   ]
 }
