@@ -206,6 +206,28 @@
     "6b282405d041768ecbcf3118"
    ],
    "note": "Metricool posts failed (account limit); YouTube + Instagram published via Buffer on 2026-12-20 ~21:52"
+  },
+  {
+   "date": "2026-12-21",
+   "day_type": "regular",
+   "seed": 4,
+   "title": "خريطة اللولوة",
+   "summary": "غوّاص يرمي اللولو الصغير ويلقى لولوة عليها خريطة توصله لنخلة بيته، وتحتها جرّة فيها كل الحبّات اللي رماها؛ أمه جمعتها من سنين والنوخذة حفر لها الخريطة: القليل مع القليل كثير.",
+   "slug": "The Pearl Map",
+   "ending": "حكمة على طريقة حكايات الأجداد",
+   "voice": "راوي (كان فيه…)",
+   "style": "jamr",
+   "branch": "story-20261221-the-pearl-map",
+   "youtube": {
+    "url": "queued",
+    "job": "20261221-story-the-pearl-map"
+   },
+   "buffer": [
+    "6b28e22230e66d73ec7dacc4"
+   ],
+   "media_copies": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b28e21c421e2b642a98aab8"
+   ]
   }
  ]
 }
