@@ -1,183 +1,211 @@
 {
-  "note": "Published history of the channel سرّ القصة. The daily tasks read this to avoid repeats and append one entry after each publish.",
-  "episodes": [
-    {
-      "date": "2026-12-14",
-      "topic": "ماري سيليست",
-      "slug": "Mary Celeste",
-      "branch": "ep-001-mary-celeste"
-    },
-    {
-      "date": "2026-12-15",
-      "topic": "مدينة إرم ذات العماد / أوبار المفقودة",
-      "slug": "Lost City of Ubar",
-      "branch": "ep-20261215-lost-city-of-ubar-v3"
-    },
-    {
-      "date": "2026-12-16",
-      "topic": "حادثة ممر دياتلوف",
-      "slug": "Dyatlov Pass",
-      "branch": "ep-20261216-dyatlov-pass"
-    },
-    {
-      "date": "2026-12-17",
-      "topic": "مستعمرة روانوك المفقودة",
-      "slug": "Roanoke Lost Colony",
-      "branch": "ep-20261217-roanoke-lost-colony",
-      "structure": "الحكاية",
-      "youtube_long": "https://www.youtube.com/watch?v=sVxy2EycODw",
-      "media_copies": [
-        "https://static.metricool.com/planner/202612/8875676-file-14807149099073825933.mp4",
-        "https://static.metricool.com/planner/202612/8875676-file-2215551707923760239.mp4"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "topic": "مخطوطة فوينتش",
-      "slug": "Voynich Manuscript",
-      "branch": "ep-20261218-voynich-manuscript",
-      "structure": "ملف القضية",
-      "hook": "سؤال مباشر",
-      "style": "qamar",
-      "prepared": "2026-12-17",
-      "media_copies": [
-        "https://static.metricool.com/planner/202612/8875676-file-5278298168007488837.mp4",
-        "https://static.metricool.com/planner/202612/8875676-file-3618154701614166494.mp4"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "topic": "الرحلة 19 ومثلث برمودا",
-      "slug": "Flight 19",
-      "branch": "ep-20261219-flight-19",
-      "structure": "ثلاثة أدلة",
-      "hook": "رقم صادم",
-      "style": "jamr",
-      "titles": {
-        "long": "٢٧ رجل اختفوا في ليلة وحدة… ثلاثة أدلة تكشف ما حدث | الرحلة 19 ومثلث برمودا",
-        "short": "طيارة الإنقاذ اللي اختفت هي بعد! الرحلة 19 #shorts"
-      },
-      "metricool": [
-        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-5032003852324093530",
-        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=7481431747360080690",
-        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=1091949929388196346",
-        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=5429262086138578962"
-      ],
-      "media_copies": [
-        "https://static.metricool.com/planner/202612/8875676-file-14587942004822679030.mp4",
-        "https://static.metricool.com/planner/202612/8875676-file-7825380500923999116.mp4"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "topic": "حفرة المال في جزيرة أوك",
-      "slug": "Oak Island Money Pit",
-      "branch": "ep-20261220-oak-island-money-pit",
-      "structure": "أسطورة أم حقيقة",
-      "hook": "تخيّل…",
-      "style": "dhahab",
-      "titles": {
-        "long": "حجر منقوش اختفى وحفرة تغرق… أسطورة ولا حقيقة؟ | حفرة المال في جزيرة أوك",
-        "short": "حجر الكنز اللي اختفى في محل تجليد كتب! #shorts"
-      },
-      "metricool": [
-        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=2886561359744024982",
-        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=5229693105749114959",
-        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=1130088157466085934",
-        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-1606349884173237117"
-      ],
-      "media_copies": [
-        "https://static.metricool.com/planner/202612/8875676-file-13951004270815713565.mp4",
-        "https://static.metricool.com/planner/202612/8875676-file-7560892646029978756.mp4"
-      ],
-      "note": "Metricool posts failed (account limit); YouTube long+short queued in yt-jobs (own API publisher)",
-      "youtube": {
-        "jobs": [
-          "20261220-oak-island-long",
-          "20261220-oak-island-short"
-        ]
-      }
-    }
-  ],
-  "stories": [
-    {
-      "date": "2026-12-17",
-      "seed": 0,
-      "title": "إشارة من البحر",
-      "slug": "Signal From The Sea",
-      "ending": "غامضة مفتوحة",
-      "voice": "راوي",
-      "branch": "story-20261217-signal-from-the-sea",
-      "media_copies": [
-        "https://static.metricool.com/planner/202612/8875676-file-13183351350981814926.mp4"
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "seed": 1,
-      "title": "الناقة الشاردة",
-      "summary": "ولد في قرية طين بنجد سنة القحط يلحق ناقة غريبة بلا راعي، فتدله على بير قديمة مطمورة تنقذ القرية من الرحيل.",
-      "slug": "The Stray Camel",
-      "ending": "دافئة عاطفية",
-      "voice": "متكلم (أنا)",
-      "style": "aaj",
-      "branch": "story-20261218-the-stray-camel",
-      "metricool": [
-        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=7527483665423025674",
-        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=5805463293337880524",
-        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=7902545529823514357"
-      ],
-      "media_copies": [
-        "https://static.metricool.com/planner/202612/8875676-file-4496315395006122270.mp4"
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "seed": 2,
-      "title": "الراكب الصامت",
-      "summary": "سوّاق تاكسي على طريق الدمام يركب معه شيبة ما يتكلم ويدفع بريالات عمرها خمسين سنة، ويتضح إنه جامع عملات كان يتابع مزاد بسماعة تحت شماغه.",
-      "slug": "The Silent Passenger",
-      "ending": "تفسير منطقي ذكي",
-      "voice": "مخاطَب (تخيّل إنك)",
-      "style": "qamar",
-      "branch": "story-20261219-the-silent-passenger",
-      "metricool": [
-        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-3899388793702562417",
-        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=1117977921135987421",
-        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=2744262738084841824"
-      ],
-      "media_copies": [
-        "https://static.metricool.com/planner/202612/8875676-file-6114449489465787621.mp4"
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "seed": 3,
-      "title": "غرامة الستين سنة",
-      "summary": "أمينة مكتبة في الأحساء تلقى كتاب مرجّع بعد ستين سنة وفيه ورقة باسمها، ويطلع المستعير شيبة كان خايف ستين سنة من أمينة المكتبة القديمة اللي اسمها منيرة بعد، والكتاب عنوانه «كيف تتغلب على خوفك».",
-      "slug": "The Sixty Year Fine",
-      "ending": "طريفة خفيفة",
-      "voice": "يبدأ من اللحظة الأخيرة ثم «قبل ثلاث أيام»",
-      "style": "jamr",
-      "branch": "story-20261220-the-sixty-year-fine-v3",
-      "metricool": [
-        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-4562982392227346166",
-        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=7600891191372892798",
-        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-4895996128637794055"
-      ],
-      "media_copies": [
-        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2823f13bc763acbf489e02"
-      ],
-      "audio": "voice + light per-scene sfx (ambient bed removed at user request)",
-      "youtube": {
-        "url": "https://www.youtube.com/watch?v=Ebd4gtE7Zc8",
-        "via": "buffer (test)"
-      },
-      "buffer": [
-        "6b2824031ade8fa540b772a2",
-        "6b282405d041768ecbcf3118"
-      ],
-      "note": "Metricool posts failed (account limit); YouTube + Instagram published via Buffer on 2026-12-20 ~21:52"
-    }
-  ]
+ "note": "Published history of the channel سرّ القصة. The daily tasks read this to avoid repeats and append one entry after each publish.",
+ "episodes": [
+  {
+   "date": "2026-12-14",
+   "topic": "ماري سيليست",
+   "slug": "Mary Celeste",
+   "branch": "ep-001-mary-celeste"
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "مدينة إرم ذات العماد / أوبار المفقودة",
+   "slug": "Lost City of Ubar",
+   "branch": "ep-20261215-lost-city-of-ubar-v3"
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "حادثة ممر دياتلوف",
+   "slug": "Dyatlov Pass",
+   "branch": "ep-20261216-dyatlov-pass"
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "مستعمرة روانوك المفقودة",
+   "slug": "Roanoke Lost Colony",
+   "branch": "ep-20261217-roanoke-lost-colony",
+   "structure": "الحكاية",
+   "youtube_long": "https://www.youtube.com/watch?v=sVxy2EycODw",
+   "media_copies": [
+    "https://static.metricool.com/planner/202612/8875676-file-14807149099073825933.mp4",
+    "https://static.metricool.com/planner/202612/8875676-file-2215551707923760239.mp4"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "topic": "مخطوطة فوينتش",
+   "slug": "Voynich Manuscript",
+   "branch": "ep-20261218-voynich-manuscript",
+   "structure": "ملف القضية",
+   "hook": "سؤال مباشر",
+   "style": "qamar",
+   "prepared": "2026-12-17",
+   "media_copies": [
+    "https://static.metricool.com/planner/202612/8875676-file-5278298168007488837.mp4",
+    "https://static.metricool.com/planner/202612/8875676-file-3618154701614166494.mp4"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "topic": "الرحلة 19 ومثلث برمودا",
+   "slug": "Flight 19",
+   "branch": "ep-20261219-flight-19",
+   "structure": "ثلاثة أدلة",
+   "hook": "رقم صادم",
+   "style": "jamr",
+   "titles": {
+    "long": "٢٧ رجل اختفوا في ليلة وحدة… ثلاثة أدلة تكشف ما حدث | الرحلة 19 ومثلث برمودا",
+    "short": "طيارة الإنقاذ اللي اختفت هي بعد! الرحلة 19 #shorts"
+   },
+   "metricool": [
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-5032003852324093530",
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=7481431747360080690",
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=1091949929388196346",
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=5429262086138578962"
+   ],
+   "media_copies": [
+    "https://static.metricool.com/planner/202612/8875676-file-14587942004822679030.mp4",
+    "https://static.metricool.com/planner/202612/8875676-file-7825380500923999116.mp4"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "topic": "حفرة المال في جزيرة أوك",
+   "slug": "Oak Island Money Pit",
+   "branch": "ep-20261220-oak-island-money-pit",
+   "structure": "أسطورة أم حقيقة",
+   "hook": "تخيّل…",
+   "style": "dhahab",
+   "titles": {
+    "long": "حجر منقوش اختفى وحفرة تغرق… أسطورة ولا حقيقة؟ | حفرة المال في جزيرة أوك",
+    "short": "حجر الكنز اللي اختفى في محل تجليد كتب! #shorts"
+   },
+   "metricool": [
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=2886561359744024982",
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=5229693105749114959",
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=1130088157466085934",
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-1606349884173237117"
+   ],
+   "media_copies": [
+    "https://static.metricool.com/planner/202612/8875676-file-13951004270815713565.mp4",
+    "https://static.metricool.com/planner/202612/8875676-file-7560892646029978756.mp4"
+   ],
+   "note": "Metricool posts failed (account limit); YouTube long+short queued in yt-jobs (own API publisher)",
+   "youtube": {
+    "jobs": [
+     "20261220-oak-island-long",
+     "20261220-oak-island-short"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "topic": "آلة أنتيكيثيرا",
+   "slug": "Antikythera Mechanism",
+   "branch": "ep-20261221-antikythera-mechanism",
+   "structure": "ملف القضية",
+   "hook": "اقتباس من مصدر أصلي (شيشرون عن كرة أرخميدس)",
+   "style": "fayrouz",
+   "titles": {
+    "long": "جهاز من قبل الميلاد يتنبأ بالكسوف… مين صنعه؟ | آلة أنتيكيثيرا",
+    "short": "نزل يدوّر إسفنج… وطلع بأغرب جهاز في التاريخ #shorts"
+   },
+   "youtube": {
+    "long": "queued",
+    "short": "queued",
+    "jobs": [
+     "20261221-antikythera-mechanism-long",
+     "20261221-antikythera-mechanism-short"
+    ]
+   },
+   "buffer": [
+    "6b28cf88f2c012c1b7afd86d"
+   ],
+   "media_copies": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b28cf83be1551a467d50159"
+   ],
+   "note": "YouTube secrets not set: jobs pending. No TikTok channel in Buffer; Instagram reel scheduled 18:30."
+  }
+ ],
+ "stories": [
+  {
+   "date": "2026-12-17",
+   "seed": 0,
+   "title": "إشارة من البحر",
+   "slug": "Signal From The Sea",
+   "ending": "غامضة مفتوحة",
+   "voice": "راوي",
+   "branch": "story-20261217-signal-from-the-sea",
+   "media_copies": [
+    "https://static.metricool.com/planner/202612/8875676-file-13183351350981814926.mp4"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "seed": 1,
+   "title": "الناقة الشاردة",
+   "summary": "ولد في قرية طين بنجد سنة القحط يلحق ناقة غريبة بلا راعي، فتدله على بير قديمة مطمورة تنقذ القرية من الرحيل.",
+   "slug": "The Stray Camel",
+   "ending": "دافئة عاطفية",
+   "voice": "متكلم (أنا)",
+   "style": "aaj",
+   "branch": "story-20261218-the-stray-camel",
+   "metricool": [
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=7527483665423025674",
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=5805463293337880524",
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=7902545529823514357"
+   ],
+   "media_copies": [
+    "https://static.metricool.com/planner/202612/8875676-file-4496315395006122270.mp4"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "seed": 2,
+   "title": "الراكب الصامت",
+   "summary": "سوّاق تاكسي على طريق الدمام يركب معه شيبة ما يتكلم ويدفع بريالات عمرها خمسين سنة، ويتضح إنه جامع عملات كان يتابع مزاد بسماعة تحت شماغه.",
+   "slug": "The Silent Passenger",
+   "ending": "تفسير منطقي ذكي",
+   "voice": "مخاطَب (تخيّل إنك)",
+   "style": "qamar",
+   "branch": "story-20261219-the-silent-passenger",
+   "metricool": [
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-3899388793702562417",
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=1117977921135987421",
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=2744262738084841824"
+   ],
+   "media_copies": [
+    "https://static.metricool.com/planner/202612/8875676-file-6114449489465787621.mp4"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "seed": 3,
+   "title": "غرامة الستين سنة",
+   "summary": "أمينة مكتبة في الأحساء تلقى كتاب مرجّع بعد ستين سنة وفيه ورقة باسمها، ويطلع المستعير شيبة كان خايف ستين سنة من أمينة المكتبة القديمة اللي اسمها منيرة بعد، والكتاب عنوانه «كيف تتغلب على خوفك».",
+   "slug": "The Sixty Year Fine",
+   "ending": "طريفة خفيفة",
+   "voice": "يبدأ من اللحظة الأخيرة ثم «قبل ثلاث أيام»",
+   "style": "jamr",
+   "branch": "story-20261220-the-sixty-year-fine-v3",
+   "metricool": [
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-4562982392227346166",
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=7600891191372892798",
+    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-4895996128637794055"
+   ],
+   "media_copies": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2823f13bc763acbf489e02"
+   ],
+   "audio": "voice + light per-scene sfx (ambient bed removed at user request)",
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=Ebd4gtE7Zc8",
+    "via": "buffer (test)"
+   },
+   "buffer": [
+    "6b2824031ade8fa540b772a2",
+    "6b282405d041768ecbcf3118"
+   ],
+   "note": "Metricool posts failed (account limit); YouTube + Instagram published via Buffer on 2026-12-20 ~21:52"
+  }
+ ]
 }
