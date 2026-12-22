@@ -125,6 +125,34 @@
     "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b28cf83be1551a467d50159"
    ],
    "note": "YouTube secrets not set: jobs pending. No TikTok channel in Buffer; Instagram reel scheduled 18:30."
+  },
+  {
+   "date": "2026-12-22",
+   "topic": "خطوط نازكا",
+   "slug": "Nazca Lines",
+   "branch": "ep-20261222-nazca-lines",
+   "structure": "الحكاية",
+   "hook": "سؤال مباشر للمشاهد (ليش ترسم شي ما تشوفه؟)",
+   "style": "aaj",
+   "titles": {
+    "long": "رسوم عملاقة في الصحراء… رسموها لمين؟ | خطوط نازكا",
+    "short": "شالوا الحجارة حجر حجر… ورسموا عنكبوت عملاق #shorts"
+   },
+   "youtube": {
+    "long": "https://www.youtube.com/watch?v=kV6sGIv35ak",
+    "short": "https://www.youtube.com/watch?v=5QNFTtHXQos",
+    "jobs": [
+     "20261222-nazca-lines-long",
+     "20261222-nazca-lines-short"
+    ]
+   },
+   "buffer": [
+    "6b2a23fdb3fbd43a63c18021"
+   ],
+   "media_copies": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2a23f44f9ef4be19a7c1f1"
+   ],
+   "note": "No TikTok channel in Buffer; Instagram reel scheduled 18:30. Pixabay returned 429 three times before succeeding on the third retry."
   }
  ],
  "stories": [
