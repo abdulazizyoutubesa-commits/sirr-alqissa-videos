@@ -42,10 +42,9 @@ def creds():
     if not (cid and sec and rt):
         return None
     from google.oauth2.credentials import Credentials
+    # no "scopes" here: the refresh token keeps the scopes it was granted (asking for others gives invalid_scope)
     return Credentials(None, refresh_token=rt, client_id=cid, client_secret=sec,
-                       token_uri="https://oauth2.googleapis.com/token",
-                       scopes=["https://www.googleapis.com/auth/youtube.upload",
-                               "https://www.googleapis.com/auth/youtube"])
+                       token_uri="https://oauth2.googleapis.com/token")
 
 
 def download(url, suffix):
