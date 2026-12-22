@@ -16,7 +16,8 @@
     "shorts"
   ],
   "category_id": "24",
-  "publish_at": "",
+  "publish_at": "2026-12-24T14:00:00+03:00",
   "notify": false,
-  "branch": "ep-20261220-oak-island-money-pit"
+  "branch": "ep-20261220-oak-island-money-pit",
+  "upload_after": "2026-12-24T12:00:00+03:00"
 }

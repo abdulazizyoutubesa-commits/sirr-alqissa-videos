@@ -19,7 +19,8 @@
     "shorts"
   ],
   "category_id": "24",
-  "publish_at": "2026-12-21T18:00:00+03:00",
+  "publish_at": "2026-12-23T14:00:00+03:00",
   "notify": false,
-  "branch": "ep-20261221-antikythera-mechanism"
+  "branch": "ep-20261221-antikythera-mechanism",
+  "upload_after": "2026-12-23T12:00:00+03:00"
 }

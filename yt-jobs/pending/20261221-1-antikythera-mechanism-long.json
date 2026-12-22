@@ -18,7 +18,8 @@
     "Antikythera mechanism"
   ],
   "category_id": "24",
-  "publish_at": "2026-12-21T16:00:00+03:00",
+  "publish_at": "2026-12-23T13:00:00+03:00",
   "notify": true,
-  "branch": "ep-20261221-antikythera-mechanism"
+  "branch": "ep-20261221-antikythera-mechanism",
+  "upload_after": "2026-12-23T12:00:00+03:00"
 }

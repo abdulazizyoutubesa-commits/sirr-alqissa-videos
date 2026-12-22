@@ -15,6 +15,8 @@ Job file fields:
   publish_at    ISO 8601 with offset, e.g. "2026-12-21T16:00:00+03:00"; past/empty = publish now
   thumb_url     public URL of a jpg/png (optional; ≤2 MB, recompressed if larger)
   after         job id that must be done first (e.g. the Short waits for the long video)
+  upload_after  ISO 8601 with offset (optional): the job stays pending until this time, so a backlog
+                is spread over several days and never eats one day's upload quota
   language      default "ar"
   notify        default true
 
@@ -163,6 +165,14 @@ def main():
             log(f"{jid}: already done, removing duplicate pending file")
             p.unlink()
             continue
+        ua = job.get("upload_after")
+        if ua:
+            t = datetime.datetime.fromisoformat(ua)
+            if t.tzinfo is None:
+                t = t.replace(tzinfo=datetime.timezone(datetime.timedelta(hours=3)))
+            if datetime.datetime.now(datetime.timezone.utc) < t:
+                log(f"{jid}: held until {ua}")
+                continue
         if job.get("after") and not (DONE / f"{job['after']}.json").exists():
             log(f"{jid}: waiting for {job['after']}")
             continue
@@ -174,6 +184,10 @@ def main():
         except LookupError as e:
             log(f"{jid}: description links to {e} which is not done yet; retry later")
         except Exception as e:
+            if any(k in str(e) for k in ("quotaExceeded", "uploadLimitExceeded", "rateLimitExceeded")):
+                # daily quota / upload limit: not the job's fault; keep it pending and try next run
+                log(f"::warning::{jid}: YouTube quota/limit reached, will retry on a later run: {str(e)[:300]}")
+                break
             job["attempts"] = int(job.get("attempts", 0)) + 1
             job["last_error"] = str(e)[:800]
             log(f"::warning::{jid}: attempt {job['attempts']} failed: {job['last_error']}")
