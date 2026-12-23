@@ -311,6 +311,32 @@
       "media_copies": [
         "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2a34cf3bb9aa74b550e851"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "day_type": "regular",
+      "seed": 5,
+      "title": "رواشين البلد",
+      "summary": "ساكن جديد في بيت قديم بجدة البلد يلقى الرواشين مفتوحة كل فجر إلا وحدة، ويطلع جاره الشيبة نجّارها القديم يفتحها بعصا من سطحه عشان الخشب يشم هوا البحر وما يتشقق، والمسكّرة تقابل شمس الضحى؛ ومن يومها يفتحونها سوا.",
+      "slug": "Rawashin of Al-Balad",
+      "ending": "دافئة عاطفية",
+      "voice": "مخاطَب (تخيّل إنك)",
+      "style": "jamr",
+      "branch": "story-20261223-rawashin-of-al-balad",
+      "x_question": "بيت قديم في جدة البلد… تسكّر رواشينه كل ليلة والباب بالمفتاح، والفجر تلقاها كلها مفتوحة إلا وحدة. وش تتوقع السبب؟ 1⃣ هوا البحر 2⃣ أحد يدخل البيت بالليل 3⃣ أحد يعرف سر الخشب 4⃣ شي ما له تفسير",
+      "youtube": {
+        "url": "https://www.youtube.com/watch?v=wjhIxjArm_o",
+        "job": "20261223-story-rawashin-of-al-balad"
+      },
+      "buffer": [
+        "6b2b8679bb9e79a598db8cd9",
+        "6b2b8679bb9e79a598db8cdb",
+        "6b2b867a97ccd0c07ede52b5",
+        "6b2b86f2d2c51bc3824e56fc"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2b866a1c069584ced44e80"
+      ]
     }
   ]
 }
