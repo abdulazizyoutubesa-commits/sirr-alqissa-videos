@@ -153,6 +153,37 @@
         "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2a23f44f9ef4be19a7c1f1"
       ],
       "note": "No TikTok channel in Buffer; Instagram reel scheduled 18:30. Pixabay returned 429 three times before succeeding on the third retry."
+    },
+    {
+      "date": "2026-12-23",
+      "topic": "إشارة \"واو!\"",
+      "slug": "The Wow Signal",
+      "branch": "ep-20261223-the-wow-signal",
+      "structure": "ثلاثة أدلة",
+      "hook": "تناقض (الكل يقول رسالة مشفّرة… بس الورقة الأصلية تقول قياس قوة)",
+      "style": "qamar",
+      "titles": {
+        "long": "٧٢ ثانية من الفضاء… وما تكررت أبدًا! | إشارة واو",
+        "short": "رمز 6EQUJ5 مو رسالة من الفضاء! #shorts"
+      },
+      "x_question": "وش أقرب تفسير لإشارة واو حسب أحدث دراسة؟ 1⃣ مذنّبان عابران 2⃣ سحابة هيدروجين أضاءتها ومضة نجم مغناطيسي 3⃣ رسالة من حضارة فضائية",
+      "youtube": {
+        "long": "https://www.youtube.com/watch?v=mJfPX1wWAFc",
+        "short": "https://www.youtube.com/watch?v=wv-FFcz5-UM",
+        "jobs": [
+          "20261223-the-wow-signal-long",
+          "20261223-the-wow-signal-short"
+        ]
+      },
+      "buffer": [
+        "6b2b7575f6bc72bf6649f222",
+        "6b2b757648f04fc05553ab7b",
+        "6b2b7576ee4f43813ef91ad8",
+        "6b2b75ed7cc3158b4d206f5b"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2b7569b7c0772934e25c17"
+      ]
     }
   ],
   "stories": [
