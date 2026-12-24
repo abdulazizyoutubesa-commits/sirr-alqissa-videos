@@ -368,6 +368,33 @@
       "media_copies": [
         "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2b866a1c069584ced44e80"
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "day_type": "folk",
+      "seed": "folk",
+      "folk_seed": "F1",
+      "title": "لا تشرب من بير مغطاة بحجر… والسبب ما توقعته!",
+      "summary": "ساجر تخرب سيارته في البر ويلقى بير مغطاة بحجر؛ ماها مالح، وتحت الحجر سهم محفور يدلّه على البير الحلوة: الشيبان يغطّون المالحة ويعلّمون على الحلوة.",
+      "slug": "The Covered Well",
+      "ending": "تفسير منطقي ذكي",
+      "voice": "يبدأ من اللحظة الأخيرة ثم «قبل ثلاث أيام»",
+      "style": "jamr",
+      "branch": "story-20261224-the-covered-well",
+      "x_question": "ليش تتوقع غطّوها؟ 1⃣ ماها فاسد أو مالح 2⃣ عشان ما يطيح فيها أحد 3⃣ يخبّون فيها شي 4⃣ يحفظونها للمحتاج",
+      "youtube": {
+        "url": "https://www.youtube.com/watch?v=SsaK95rPrFc",
+        "job": "20261224-story-the-covered-well"
+      },
+      "buffer": [
+        "6b2cd7b6f4651c6202e4f47d",
+        "6b2cd7b6f4651c6202e4f47f",
+        "6b2cd7b62880381f19443916",
+        "6b2cd82fcf4001168b64e522"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2cd7a6e38776fb6ffd81f2"
+      ]
     }
   ]
 }
