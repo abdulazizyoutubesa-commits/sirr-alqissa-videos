@@ -184,6 +184,37 @@
       "media_copies": [
         "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2b7569b7c0772934e25c17"
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "topic": "بطارية بغداد",
+      "slug": "The Baghdad Battery",
+      "branch": "ep-20261224-the-baghdad-battery",
+      "structure": "أسطورة أم حقيقة",
+      "hook": "رقم صادم (جرّة طولها ١٥ سم عمرها قرابة ألفي سنة… أول بطارية؟)",
+      "style": "dhahab",
+      "titles": {
+        "long": "جرّبوها بعصير ليمون وطلعت كهرباء… بس هل هي بطارية؟ | بطارية بغداد",
+        "short": "عشر جرار وعصير ليمون… وطلعت كهرباء! #shorts"
+      },
+      "x_question": "وش كانت جرّة بغداد فعلًا حسب أقوى الأدلة؟ 1 بطارية لطلاء الفضة بالذهب 2 جرّة لحفظ لفائف مكتوبة 3 جهاز علاج بالكهرباء (الجواب: 2)",
+      "youtube": {
+        "long": "https://www.youtube.com/watch?v=OffKDnjUa-E",
+        "short": "https://www.youtube.com/watch?v=XTvlbN7toKU",
+        "jobs": [
+          "20261224-the-baghdad-battery-long",
+          "20261224-the-baghdad-battery-short"
+        ]
+      },
+      "buffer": [
+        "6b2cc4a7f4651c6202def4b6",
+        "6b2cc4a7f4651c6202def4bd",
+        "6b2cc4a8a67e7d5caa787000",
+        "6b2cc52df3f624c49fc50e0c"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2cc499a757e353b42776cc"
+      ]
     }
   ],
   "stories": [
