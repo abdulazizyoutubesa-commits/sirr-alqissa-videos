@@ -426,6 +426,33 @@
       "media_copies": [
         "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2cd7a6e38776fb6ffd81f2"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "day_type": "part2",
+      "seed": "part2",
+      "part_of": "2026-12-22",
+      "title": "الصوت ناداه مرة ثانية… وأخوه جنبه! (الجزء الثاني)",
+      "summary": "سالم يرجع للنفود مع أخوه فهد، ومع المغرب يسمعون «يا سالم» بصوت فهد وفهد جنبه؛ يطلع شيبة صوته يشبه فهد ونعاله من نفس دكان القرية، وناقته اسمها سالم يناديها كل مغرب للعشا وما ترد.",
+      "slug": "The Voice in the Nafud Part Two",
+      "ending": "طريفة خفيفة",
+      "voice": "راوي (كان فيه…)",
+      "style": "jamr",
+      "branch": "story-20261225-the-voice-in-the-nafud-part-two",
+      "x_question": "سالم رجع للنفود ومعه أخوه فهد… ومع المغرب جاهم الصوت: يا سالم! بصوت فهد نفسه، وفهد واقف جنبه. مين تتوقع كان ينادي؟ 1 أحد يقلّد صوت فهد 2 صدى من ورا الطعس 3 شي ما له تفسير 4 أحد ينادي سالم ثاني",
+      "youtube": {
+        "url": "https://www.youtube.com/watch?v=LKaGK_ijimE",
+        "job": "20261225-story-the-voice-in-the-nafud-part-two"
+      },
+      "buffer": [
+        "6b2e2a4820526577bb4389a9",
+        "6b2e2a483b7750b7ea7961b7",
+        "6b2e2a482b0a871074bcb7bc",
+        "6b2e2ab720526577bb439d66"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2e2a381d8c8e1d2d3059a4"
+      ]
     }
   ]
 }
