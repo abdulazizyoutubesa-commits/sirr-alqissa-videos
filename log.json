@@ -215,6 +215,37 @@
       "media_copies": [
         "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2cc499a757e353b42776cc"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "topic": "صخور وادي الموت المتحركة (لغز انحل)",
+      "slug": "Sailing Stones of Death Valley",
+      "branch": "ep-20261225-sailing-stones-of-death-valley",
+      "structure": "ملف القضية",
+      "hook": "تخيّل… (قاع بحيرة جافة وصخرة وراها أثر بلا أقدام)",
+      "style": "aaj offset: 10",
+      "titles": {
+        "long": "صخور تمشي لحالها… والعلماء أخيراً صوّروها! | صخور وادي الموت المتحركة",
+        "short": "حط صخرة في الفريزر… عشان يحل لغز عمره قرن! #shorts"
+      },
+      "x_question": "وش اللي يحرّك صخور وادي الموت؟ 1 رياح بقوة الإعصار 2 جليد رقيق مع ريح خفيفة 3 مجال مغناطيسي",
+      "youtube": {
+        "long": "https://www.youtube.com/watch?v=JJW9poVJe6E",
+        "short": "https://www.youtube.com/watch?v=V3yMwj4wifM",
+        "jobs": [
+          "20261225-sailing-stones-of-death-valley-long",
+          "20261225-sailing-stones-of-death-valley-short"
+        ]
+      },
+      "buffer": [
+        "6b2e1624b153ef714d0fe559",
+        "6b2e1630b153ef714d0fe7ff",
+        "6b2e16306a8dfd2bf7ab824e",
+        "6b2e16b46a8dfd2bf7ab9ce5"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2e16181d8c8e1d2d30441a"
+      ]
     }
   ],
   "stories": [
