@@ -484,6 +484,32 @@
       "media_copies": [
         "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2e2a381d8c8e1d2d3059a4"
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "day_type": "regular",
+      "seed": 6,
+      "title": "راعي في عسير صدّق راديو في مغارة… يذيع أخبار بكرة! #shorts",
+      "summary": "راعي في جبال عسير يسمع في مغارة راديو يذيع «أخبار بكرة» وينزل السيل في نفس الساعة، ويطلع المذيع العم ظافر: راعي قديم يقرا الغيم ويسجّل بصوته لأن الشباب يصدّقون الراديو أكثر من الشيبان؛ بكرة مكتوب في غيم اليوم.",
+      "slug": "Cave Radio",
+      "ending": "حكمة على طريقة حكايات الأجداد",
+      "voice": "متكلم (أنا)",
+      "style": "jamr",
+      "branch": "story-20261226-cave-radio",
+      "x_question": "راعي في جبال عسير دخل مغارة من المطر، وسمع راديو قديم يقول: «أخبار بكرة… سيل في الوادي العصر». والسما صافية! وش تسوي لو كنت مكانه؟ 1⃣ تهرّب الغنم لراس الجبل 2⃣ تقول خرافة وتكمّل يومك 3⃣ ترجع بالليل تشوف مين يذيع",
+      "youtube": {
+        "url": "https://www.youtube.com/watch?v=wTnLP6VZAsY",
+        "job": "20261226-story-cave-radio"
+      },
+      "buffer": [
+        "6b2f7a49b240e18b87da2f9e",
+        "6b2f7a513b7750b7eae77795",
+        "6b2f7a493b7750b7eae7772f",
+        "6b2f7ac76a8dfd2bf721cf4c"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2f7a36c070b81a60d3bdbb"
+      ]
     }
   ]
 }
