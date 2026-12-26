@@ -246,6 +246,37 @@
       "media_copies": [
         "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2e16181d8c8e1d2d30441a"
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "انفجار تونغوسكا",
+      "slug": "Tunguska Event",
+      "branch": "ep-20261226-tunguska-event",
+      "structure": "الحكاية",
+      "hook": "اقتباس من مصدر أصلي (سيميونوف: «كأن قميصي ولّع»)",
+      "style": "qamar offset: 2",
+      "titles": {
+        "long": "انفجار طرح ملايين الشجر… وما ترك ولا حفرة! | انفجار تونغوسكا",
+        "short": "أشجار واقفة بلا أغصان… وكل اللي حولها طايح! #shorts"
+      },
+      "x_question": "ليش ما فيه حفرة؟ 1⃣ انفجر في الجو قبل يلمس الأرض 2⃣ الحفرة هي بحيرة تشيكو 3⃣ غاز انفجر من باطن الأرض",
+      "youtube": {
+        "long": "https://www.youtube.com/watch?v=hsouzFyhzgg",
+        "short": "https://www.youtube.com/watch?v=lggOTc2Sk-o",
+        "jobs": [
+          "20261226-tunguska-event-long",
+          "20261226-tunguska-event-short"
+        ]
+      },
+      "buffer": [
+        "6b2f65de73b72b98a4fffdfe",
+        "6b2f65df1190b2fe84e99bca",
+        "6b2f65df9150bd720a91a43c",
+        "6b2f66596a8dfd2bf71ac56b"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2f65d01f019993af970fec"
+      ]
     }
   ],
   "stories": [
