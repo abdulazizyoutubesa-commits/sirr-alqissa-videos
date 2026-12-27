@@ -277,6 +277,37 @@
       "media_copies": [
         "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2f65d01f019993af970fec"
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "topic": "تماثيل جزيرة الفصح",
+      "slug": "Easter Island Moai",
+      "branch": "ep-20261227-easter-island-moai",
+      "structure": "ثلاثة أدلة",
+      "hook": "سؤال مباشر للمشاهد (كيف تنقل صخرة بحجم بيت بلا عجلات؟) بعد تكرار خطّاف الشورت (١٨ شخص وثلاث حبال… والتمثال مشى)",
+      "style": "qamar offset: 16",
+      "titles": {
+        "long": "ثلاث حبال وتمثال وزنه ٤ أطنان… ومشى! | تماثيل جزيرة الفصح",
+        "short": "١٨ شخص وثلاث حبال… والتمثال مشى! #shorts"
+      },
+      "x_question": "حسب أقوى الأدلة، كيف نقلوا تماثيل جزيرة الفصح؟ 1 زلاجات خشب 2 جذوع تتدحرج 3 مشّوها واقفة بالحبال (الجواب: 3)",
+      "youtube": {
+        "long": "https://www.youtube.com/watch?v=oeyRAN_d4ns",
+        "short": "https://www.youtube.com/watch?v=ooKntueMvhY",
+        "jobs": [
+          "20261227-easter-island-moai-long",
+          "20261227-easter-island-moai-short"
+        ]
+      },
+      "buffer": [
+        "6b30bc21eecc05c0d3db64ca",
+        "6b30bc2208ffecf39ed18e81",
+        "6b30bc22b240e18b874c7a91",
+        "6b30bcaa08ffecf39ed1b945"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b30bc129da3e05b69437d80"
+      ]
     }
   ],
   "stories": [
