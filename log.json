@@ -541,6 +541,43 @@
       "media_copies": [
         "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2f7a36c070b81a60d3bdbb"
       ]
+    },
+    {
+      "date": "2026-12-27",
+      "day_type": "folk",
+      "seed": "folk",
+      "folk_seed": "F2",
+      "title": "لا تطفي السراج في بيت الطين المهجور… والسبب شفته بعيني #shorts",
+      "summary": "مسافر يبات مع أخوه في بيت طين مهجور، يطفي السراج رغم التحذير، ويصحى يلقاه شغّال والباب مقفول من داخل… والراكب فوق الطعس كان يطالع البيت من أول لقطة.",
+      "slug": "The Mud House Lamp",
+      "ending": "غامضة مفتوحة",
+      "voice": "مخاطَب (تخيّل إنك)",
+      "style": "jamr",
+      "opening": "لا تطفي السراج في",
+      "kinds": [
+        "caravan",
+        "desert",
+        "jar",
+        "plain",
+        "ruins",
+        "title"
+      ],
+      "clue": "راكب ناقة واقف فوق الطعس جنب البيت في أول لقطة",
+      "branch": "story-20261227-the-mud-house-lamp",
+      "x_question": "سؤال الليلة 🤔 عاصفة رمل، وتبات في بيت طين مهجور من سنين… وفي الزاوية سراج شغّال وزيته مليان. شايب حذّرك: لا تطفيه. وش تسوي؟ 1⃣ تطفيه وتنام 2⃣ تخليه شغّال 3⃣ تطلع من البيت",
+      "youtube": {
+        "url": "https://www.youtube.com/watch?v=Mf0vqzRAxWU",
+        "job": "20261227-story-the-mud-house-lamp"
+      },
+      "buffer": [
+        "6b30cd3f3b7750b7ea6027bb",
+        "6b30cd40eecc05c0d3e0e22b",
+        "6b30cd40c0bef71c6920f00e",
+        "6b30cdb96a8dfd2bf79a974d"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b30cd2ca681f851eb632dd0"
+      ]
     }
   ]
 }
