@@ -308,6 +308,37 @@
       "media_copies": [
         "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b30bc129da3e05b69437d80"
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "topic": "ستونهنج",
+      "slug": "Stonehenge Stones",
+      "branch": "ep-20261228-stonehenge-stones",
+      "structure": "أسطورة أم حقيقة",
+      "hook": "تناقض (الكل يقول حجارة ستونهنج من مكان واحد… بس التحاليل تقول صخرة ٦ أطنان من اسكتلندا)",
+      "style": "fayrouz offset: 0",
+      "titles": {
+        "long": "صخرة ٦ أطنان جت من اسكتلندا… والأسطورة قالت ميرلين! | لغز ستونهنج",
+        "short": "صخرة ٦ أطنان في ستونهنج… أصلها من اسكتلندا! #shorts"
+      },
+      "x_question": "صخرة المذبح في قلب ستونهنج (٦ أطنان)… من وين جت؟ 1 ويلز 2 اسكتلندا 3 إيرلندا",
+      "youtube": {
+        "long": "https://www.youtube.com/watch?v=VWArwI4-mw0",
+        "short": "https://www.youtube.com/watch?v=liGRyu_IHHA",
+        "jobs": [
+          "20261228-stonehenge-stones-long",
+          "20261228-stonehenge-stones-short"
+        ]
+      },
+      "buffer": [
+        "6b320a78ff2c8162dac04dc0",
+        "6b320a78da623337d27fd102",
+        "6b320a787b4f623d92d06b3c",
+        "6b320b04d04507edc8d1738b"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b320a6b31d7481c3e9870ca"
+      ]
     }
   ],
   "stories": [
