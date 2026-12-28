@@ -609,6 +609,40 @@
       "media_copies": [
         "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b30cd2ca681f851eb632dd0"
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "day_type": "regular",
+      "seed": 7,
+      "title": "اشترى ساعة تمشي بالعكس… ورجّعت له دقيقة أنقذ فيها غريب! #shorts",
+      "summary": "مشعل يشتري من سوق الزل ساعة نحاس تمشي بالعكس وترجّع دقيقة، يستخدمها يوقّف صياد شايب قبل العاصفة، ويطلع الشايب صاحب الساعة الأصلي من الخيط الأزرق على مفتاحها",
+      "slug": "The Backward Clock",
+      "ending": "دافئة عاطفية",
+      "voice": "يبدأ من اللحظة الأخيرة ثم «قبل ثلاث أيام»",
+      "style": "jamr",
+      "opening": "بدقيقة وحدة أنقذ مشعل",
+      "kinds": [
+        "gears",
+        "library",
+        "sea",
+        "title"
+      ],
+      "clue": "مفتاح الساعة مربوط بخيط أزرق",
+      "branch": "story-20261228-the-backward-clock",
+      "x_question": "سؤال الليلة 🤔\nلقيت ساعة نحاس قديمة تمشي بالعكس، وكل ما تعبّيها ترجع لك دقيقة… دقيقة وحدة بس.\nوش بتسوي فيها؟\n1⃣ تصلّح غلطة سويتها\n2⃣ تنقذ غريب ما تعرفه\n3⃣ تخليها لوقت أصعب\nاكتب رقمك 👇 والقصة الساعة ٦:٣٠\n#سر_القصة #قصص",
+      "youtube": {
+        "url": "https://www.youtube.com/watch?v=WtpyG-__7rc",
+        "job": "20261228-story-the-backward-clock"
+      },
+      "buffer": [
+        "6b321da6c62895d0de59932a",
+        "6b321da771989f3988070b6f",
+        "6b321da7f9cc51f51ec29dad",
+        "6b321e225e47106afe556fba"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b321d97455aafac34179413"
+      ]
     }
   ]
 }
