@@ -674,6 +674,43 @@
    "media_copies": [
     "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b321d97455aafac34179413"
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "day_type": "folk",
+   "seed": "folk",
+   "folk_seed": "F3",
+   "title": "لا تلتفت إذا سمعت خطوات وراك بالخلا… والسبب ما توقعته! #shorts",
+   "summary": "حمدان يرجّع الإبل مع المغيب ويسمع خطوات وراه، ما يلتفت بوصية جدته لين البيت، ويطلع وراه حوار ضايع لحق الإبل من البداية؛ والوصية عشان اللي يلتفت بالظلام يضيع الدرب.",
+   "slug": "Footsteps Behind Hamdan",
+   "ending": "تفسير منطقي ذكي",
+   "voice": "راوي (كان فيه…)",
+   "style": "jamr",
+   "opening": "لا تلتفت إذا سمعت",
+   "kinds": [
+    "caravan",
+    "desert",
+    "plain",
+    "space",
+    "title",
+    "village"
+   ],
+   "clue": "حوار صغير يمشي آخر الإبل في لقطة الرجوع",
+   "branch": "story-20261229-footsteps-behind-hamdan",
+   "x_question": "سؤال الليلة 🤔 ترجّع الإبل بالخلا مع المغيب، وتسمع خطوات وراك… توقف لا وقفت، وتمشي لا مشيت. الشيبان قالوا: لا تلتفت. وش تسوي؟ 1⃣ تلتفت وتشوف 2⃣ تكمّل لين البيت 3⃣ توقف وتنتظر",
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=Xd7xYPNizsE",
+    "job": "20261229-story-footsteps-behind-hamdan"
+   },
+   "buffer": [
+    "6b336eeb2e0f5d2fa0681df8",
+    "6b336ef42e0f5d2fa0682455",
+    "6b336eec13c76ae0622f6f58",
+    "6b33715c28d8733306f7187c"
+   ],
+   "media_copies": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b336ed8ad5661ec9cd77043"
+   ]
   }
  ]
 }
