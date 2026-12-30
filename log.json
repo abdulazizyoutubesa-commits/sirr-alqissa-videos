@@ -1,747 +1,781 @@
 {
- "note": "Published history of the channel سرّ القصة. The daily tasks read this to avoid repeats and append one entry after each publish.",
- "episodes": [
-  {
-   "date": "2026-12-14",
-   "topic": "ماري سيليست",
-   "slug": "Mary Celeste",
-   "branch": "ep-001-mary-celeste"
-  },
-  {
-   "date": "2026-12-15",
-   "topic": "مدينة إرم ذات العماد / أوبار المفقودة",
-   "slug": "Lost City of Ubar",
-   "branch": "ep-20261215-lost-city-of-ubar-v3"
-  },
-  {
-   "date": "2026-12-16",
-   "topic": "حادثة ممر دياتلوف",
-   "slug": "Dyatlov Pass",
-   "branch": "ep-20261216-dyatlov-pass"
-  },
-  {
-   "date": "2026-12-17",
-   "topic": "مستعمرة روانوك المفقودة",
-   "slug": "Roanoke Lost Colony",
-   "branch": "ep-20261217-roanoke-lost-colony",
-   "structure": "الحكاية",
-   "youtube_long": "https://www.youtube.com/watch?v=sVxy2EycODw",
-   "media_copies": [
-    "https://static.metricool.com/planner/202612/8875676-file-14807149099073825933.mp4",
-    "https://static.metricool.com/planner/202612/8875676-file-2215551707923760239.mp4"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "topic": "مخطوطة فوينتش",
-   "slug": "Voynich Manuscript",
-   "branch": "ep-20261218-voynich-manuscript",
-   "structure": "ملف القضية",
-   "hook": "سؤال مباشر",
-   "style": "qamar",
-   "prepared": "2026-12-17",
-   "media_copies": [
-    "https://static.metricool.com/planner/202612/8875676-file-5278298168007488837.mp4",
-    "https://static.metricool.com/planner/202612/8875676-file-3618154701614166494.mp4"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "topic": "الرحلة 19 ومثلث برمودا",
-   "slug": "Flight 19",
-   "branch": "ep-20261219-flight-19",
-   "structure": "ثلاثة أدلة",
-   "hook": "رقم صادم",
-   "style": "jamr",
-   "titles": {
-    "long": "٢٧ رجل اختفوا في ليلة وحدة… ثلاثة أدلة تكشف ما حدث | الرحلة 19 ومثلث برمودا",
-    "short": "طيارة الإنقاذ اللي اختفت هي بعد! الرحلة 19 #shorts"
-   },
-   "metricool": [
-    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-5032003852324093530",
-    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=7481431747360080690",
-    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=1091949929388196346",
-    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=5429262086138578962"
-   ],
-   "media_copies": [
-    "https://static.metricool.com/planner/202612/8875676-file-14587942004822679030.mp4",
-    "https://static.metricool.com/planner/202612/8875676-file-7825380500923999116.mp4"
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "topic": "حفرة المال في جزيرة أوك",
-   "slug": "Oak Island Money Pit",
-   "branch": "ep-20261220-oak-island-money-pit",
-   "structure": "أسطورة أم حقيقة",
-   "hook": "تخيّل…",
-   "style": "dhahab",
-   "titles": {
-    "long": "حجر منقوش اختفى وحفرة تغرق… أسطورة ولا حقيقة؟ | حفرة المال في جزيرة أوك",
-    "short": "حجر الكنز اللي اختفى في محل تجليد كتب! #shorts"
-   },
-   "metricool": [
-    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=2886561359744024982",
-    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=5229693105749114959",
-    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=1130088157466085934",
-    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-1606349884173237117"
-   ],
-   "media_copies": [
-    "https://static.metricool.com/planner/202612/8875676-file-13951004270815713565.mp4",
-    "https://static.metricool.com/planner/202612/8875676-file-7560892646029978756.mp4"
-   ],
-   "note": "Metricool posts failed (account limit); YouTube long+short queued in yt-jobs (own API publisher)",
-   "youtube": {
-    "jobs": [
-     "20261220-oak-island-long",
-     "20261220-oak-island-short"
-    ]
-   }
-  },
-  {
-   "date": "2026-12-21",
-   "topic": "آلة أنتيكيثيرا",
-   "slug": "Antikythera Mechanism",
-   "branch": "ep-20261221-antikythera-mechanism",
-   "structure": "ملف القضية",
-   "hook": "اقتباس من مصدر أصلي (شيشرون عن كرة أرخميدس)",
-   "style": "fayrouz",
-   "titles": {
-    "long": "جهاز من قبل الميلاد يتنبأ بالكسوف… مين صنعه؟ | آلة أنتيكيثيرا",
-    "short": "نزل يدوّر إسفنج… وطلع بأغرب جهاز في التاريخ #shorts"
-   },
-   "youtube": {
-    "long": "queued",
-    "short": "queued",
-    "jobs": [
-     "20261221-antikythera-mechanism-long",
-     "20261221-antikythera-mechanism-short"
-    ]
-   },
-   "buffer": [
-    "6b28cf88f2c012c1b7afd86d"
-   ],
-   "media_copies": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b28cf83be1551a467d50159"
-   ],
-   "note": "YouTube secrets not set: jobs pending. No TikTok channel in Buffer; Instagram reel scheduled 18:30."
-  },
-  {
-   "date": "2026-12-22",
-   "topic": "خطوط نازكا",
-   "slug": "Nazca Lines",
-   "branch": "ep-20261222-nazca-lines",
-   "structure": "الحكاية",
-   "hook": "سؤال مباشر للمشاهد (ليش ترسم شي ما تشوفه؟)",
-   "style": "aaj",
-   "titles": {
-    "long": "رسوم عملاقة في الصحراء… رسموها لمين؟ | خطوط نازكا",
-    "short": "شالوا الحجارة حجر حجر… ورسموا عنكبوت عملاق #shorts"
-   },
-   "youtube": {
-    "long": "https://www.youtube.com/watch?v=kV6sGIv35ak",
-    "short": "https://www.youtube.com/watch?v=5QNFTtHXQos",
-    "jobs": [
-     "20261222-nazca-lines-long",
-     "20261222-nazca-lines-short"
-    ]
-   },
-   "buffer": [
-    "6b2a23fdb3fbd43a63c18021"
-   ],
-   "media_copies": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2a23f44f9ef4be19a7c1f1"
-   ],
-   "note": "No TikTok channel in Buffer; Instagram reel scheduled 18:30. Pixabay returned 429 three times before succeeding on the third retry."
-  },
-  {
-   "date": "2026-12-23",
-   "topic": "إشارة \"واو!\"",
-   "slug": "The Wow Signal",
-   "branch": "ep-20261223-the-wow-signal",
-   "structure": "ثلاثة أدلة",
-   "hook": "تناقض (الكل يقول رسالة مشفّرة… بس الورقة الأصلية تقول قياس قوة)",
-   "style": "qamar",
-   "titles": {
-    "long": "٧٢ ثانية من الفضاء… وما تكررت أبدًا! | إشارة واو",
-    "short": "رمز 6EQUJ5 مو رسالة من الفضاء! #shorts"
-   },
-   "x_question": "وش أقرب تفسير لإشارة واو حسب أحدث دراسة؟ 1⃣ مذنّبان عابران 2⃣ سحابة هيدروجين أضاءتها ومضة نجم مغناطيسي 3⃣ رسالة من حضارة فضائية",
-   "youtube": {
-    "long": "https://www.youtube.com/watch?v=mJfPX1wWAFc",
-    "short": "https://www.youtube.com/watch?v=wv-FFcz5-UM",
-    "jobs": [
-     "20261223-the-wow-signal-long",
-     "20261223-the-wow-signal-short"
-    ]
-   },
-   "buffer": [
-    "6b2b7575f6bc72bf6649f222",
-    "6b2b757648f04fc05553ab7b",
-    "6b2b7576ee4f43813ef91ad8",
-    "6b2b75ed7cc3158b4d206f5b"
-   ],
-   "media_copies": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2b7569b7c0772934e25c17"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "topic": "بطارية بغداد",
-   "slug": "The Baghdad Battery",
-   "branch": "ep-20261224-the-baghdad-battery",
-   "structure": "أسطورة أم حقيقة",
-   "hook": "رقم صادم (جرّة طولها ١٥ سم عمرها قرابة ألفي سنة… أول بطارية؟)",
-   "style": "dhahab",
-   "titles": {
-    "long": "جرّبوها بعصير ليمون وطلعت كهرباء… بس هل هي بطارية؟ | بطارية بغداد",
-    "short": "عشر جرار وعصير ليمون… وطلعت كهرباء! #shorts"
-   },
-   "x_question": "وش كانت جرّة بغداد فعلًا حسب أقوى الأدلة؟ 1 بطارية لطلاء الفضة بالذهب 2 جرّة لحفظ لفائف مكتوبة 3 جهاز علاج بالكهرباء (الجواب: 2)",
-   "youtube": {
-    "long": "https://www.youtube.com/watch?v=OffKDnjUa-E",
-    "short": "https://www.youtube.com/watch?v=XTvlbN7toKU",
-    "jobs": [
-     "20261224-the-baghdad-battery-long",
-     "20261224-the-baghdad-battery-short"
-    ]
-   },
-   "buffer": [
-    "6b2cc4a7f4651c6202def4b6",
-    "6b2cc4a7f4651c6202def4bd",
-    "6b2cc4a8a67e7d5caa787000",
-    "6b2cc52df3f624c49fc50e0c"
-   ],
-   "media_copies": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2cc499a757e353b42776cc"
-   ]
-  },
-  {
-   "date": "2026-12-25",
-   "topic": "صخور وادي الموت المتحركة (لغز انحل)",
-   "slug": "Sailing Stones of Death Valley",
-   "branch": "ep-20261225-sailing-stones-of-death-valley",
-   "structure": "ملف القضية",
-   "hook": "تخيّل… (قاع بحيرة جافة وصخرة وراها أثر بلا أقدام)",
-   "style": "aaj offset: 10",
-   "titles": {
-    "long": "صخور تمشي لحالها… والعلماء أخيراً صوّروها! | صخور وادي الموت المتحركة",
-    "short": "حط صخرة في الفريزر… عشان يحل لغز عمره قرن! #shorts"
-   },
-   "x_question": "وش اللي يحرّك صخور وادي الموت؟ 1 رياح بقوة الإعصار 2 جليد رقيق مع ريح خفيفة 3 مجال مغناطيسي",
-   "youtube": {
-    "long": "https://www.youtube.com/watch?v=JJW9poVJe6E",
-    "short": "https://www.youtube.com/watch?v=V3yMwj4wifM",
-    "jobs": [
-     "20261225-sailing-stones-of-death-valley-long",
-     "20261225-sailing-stones-of-death-valley-short"
-    ]
-   },
-   "buffer": [
-    "6b2e1624b153ef714d0fe559",
-    "6b2e1630b153ef714d0fe7ff",
-    "6b2e16306a8dfd2bf7ab824e",
-    "6b2e16b46a8dfd2bf7ab9ce5"
-   ],
-   "media_copies": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2e16181d8c8e1d2d30441a"
-   ]
-  },
-  {
-   "date": "2026-12-26",
-   "topic": "انفجار تونغوسكا",
-   "slug": "Tunguska Event",
-   "branch": "ep-20261226-tunguska-event",
-   "structure": "الحكاية",
-   "hook": "اقتباس من مصدر أصلي (سيميونوف: «كأن قميصي ولّع»)",
-   "style": "qamar offset: 2",
-   "titles": {
-    "long": "انفجار طرح ملايين الشجر… وما ترك ولا حفرة! | انفجار تونغوسكا",
-    "short": "أشجار واقفة بلا أغصان… وكل اللي حولها طايح! #shorts"
-   },
-   "x_question": "ليش ما فيه حفرة؟ 1⃣ انفجر في الجو قبل يلمس الأرض 2⃣ الحفرة هي بحيرة تشيكو 3⃣ غاز انفجر من باطن الأرض",
-   "youtube": {
-    "long": "https://www.youtube.com/watch?v=hsouzFyhzgg",
-    "short": "https://www.youtube.com/watch?v=lggOTc2Sk-o",
-    "jobs": [
-     "20261226-tunguska-event-long",
-     "20261226-tunguska-event-short"
-    ]
-   },
-   "buffer": [
-    "6b2f65de73b72b98a4fffdfe",
-    "6b2f65df1190b2fe84e99bca",
-    "6b2f65df9150bd720a91a43c",
-    "6b2f66596a8dfd2bf71ac56b"
-   ],
-   "media_copies": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2f65d01f019993af970fec"
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "topic": "تماثيل جزيرة الفصح",
-   "slug": "Easter Island Moai",
-   "branch": "ep-20261227-easter-island-moai",
-   "structure": "ثلاثة أدلة",
-   "hook": "سؤال مباشر للمشاهد (كيف تنقل صخرة بحجم بيت بلا عجلات؟) بعد تكرار خطّاف الشورت (١٨ شخص وثلاث حبال… والتمثال مشى)",
-   "style": "qamar offset: 16",
-   "titles": {
-    "long": "ثلاث حبال وتمثال وزنه ٤ أطنان… ومشى! | تماثيل جزيرة الفصح",
-    "short": "١٨ شخص وثلاث حبال… والتمثال مشى! #shorts"
-   },
-   "x_question": "حسب أقوى الأدلة، كيف نقلوا تماثيل جزيرة الفصح؟ 1 زلاجات خشب 2 جذوع تتدحرج 3 مشّوها واقفة بالحبال (الجواب: 3)",
-   "youtube": {
-    "long": "https://www.youtube.com/watch?v=oeyRAN_d4ns",
-    "short": "https://www.youtube.com/watch?v=ooKntueMvhY",
-    "jobs": [
-     "20261227-easter-island-moai-long",
-     "20261227-easter-island-moai-short"
-    ]
-   },
-   "buffer": [
-    "6b30bc21eecc05c0d3db64ca",
-    "6b30bc2208ffecf39ed18e81",
-    "6b30bc22b240e18b874c7a91",
-    "6b30bcaa08ffecf39ed1b945"
-   ],
-   "media_copies": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b30bc129da3e05b69437d80"
-   ]
-  },
-  {
-   "date": "2026-12-28",
-   "topic": "ستونهنج",
-   "slug": "Stonehenge Stones",
-   "branch": "ep-20261228-stonehenge-stones",
-   "structure": "أسطورة أم حقيقة",
-   "hook": "تناقض (الكل يقول حجارة ستونهنج من مكان واحد… بس التحاليل تقول صخرة ٦ أطنان من اسكتلندا)",
-   "style": "fayrouz offset: 0",
-   "titles": {
-    "long": "صخرة ٦ أطنان جت من اسكتلندا… والأسطورة قالت ميرلين! | لغز ستونهنج",
-    "short": "صخرة ٦ أطنان في ستونهنج… أصلها من اسكتلندا! #shorts"
-   },
-   "x_question": "صخرة المذبح في قلب ستونهنج (٦ أطنان)… من وين جت؟ 1 ويلز 2 اسكتلندا 3 إيرلندا",
-   "youtube": {
-    "long": "https://www.youtube.com/watch?v=VWArwI4-mw0",
-    "short": "https://www.youtube.com/watch?v=liGRyu_IHHA",
-    "jobs": [
-     "20261228-stonehenge-stones-long",
-     "20261228-stonehenge-stones-short"
-    ]
-   },
-   "buffer": [
-    "6b320a78ff2c8162dac04dc0",
-    "6b320a78da623337d27fd102",
-    "6b320a787b4f623d92d06b3c",
-    "6b320b04d04507edc8d1738b"
-   ],
-   "media_copies": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b320a6b31d7481c3e9870ca"
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "topic": "حراس منارة جزر فلانان",
-   "slug": "Flannan Isles Keepers",
-   "branch": "ep-20261229-flannan-isles-keepers",
-   "structure": "ملف القضية",
-   "hook": "رقم صادم (على ارتفاع ١١٠ أقدام فوق البحر… عوامة النجاة مقطوعة من حبالها) + خطّاف الشورت بالحرف في المشهد الثاني",
-   "style": "aaj offset: 17",
-   "titles": {
-    "long": "منارة مرتبة والسراج جاهز… والحراس الثلاثة اختفوا! | لغز جزر فلانان",
-    "short": "منارة مرتبة… والحراس الثلاثة اختفوا! #shorts"
-   },
-   "x_question": "وش أرجح تفسير لاختفاء حراس منارة فلانان حسب تقرير المفتش؟ 1 موجة ضخمة عند المرسى 2 هربوا بقارب 3 خلاف بينهم",
-   "youtube": {
-    "long": "https://www.youtube.com/watch?v=RFcUgAWNBO4",
-    "short": "https://www.youtube.com/watch?v=WsCeJ4zOB3Y",
-    "jobs": [
-     "20261229-flannan-isles-keepers-long",
-     "20261229-flannan-isles-keepers-short"
-    ]
-   },
-   "buffer": [
-    "6b335d2d28d8733306ef41f4",
-    "6b335d2e13c76ae06228582e",
-    "6b335d2e7cf40506c88317b6",
-    "6b335db2540cfa94438b32c5"
-   ],
-   "media_copies": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b335d1cad5661ec9cd755db"
-   ]
-  },
-  {
-   "date": "2026-12-30",
-   "topic": "اختفاء أميليا إيرهارت",
-   "slug": "Amelia Earhart Disappearance",
-   "branch": "ep-20261230-amelia-earhart-disappearance",
-   "structure": "الحكاية",
-   "hook": "تخيّل… (راديو سفينة إتاسكا: لازم إننا فوقكم بس ما نشوفكم) + خطّاف الشورت بالحرف في المشهد الثاني (صورة سونار من قاع المحيط… شكلها طيارة بالضبط!)",
-   "style": "aaj offset: 27",
-   "titles": {
-    "long": "«إحنا فوقكم… وما نشوفكم» آخر رسالة قبل ما تختفي! | لغز أميليا إيرهارت",
-    "short": "صورة سونار شكلها طيارة… وطلعت صخرة! #shorts"
-   },
-   "x_question": "وش طلعت اللمعة اللي فحصتها بعثة أكتوبر ٢٠٢٦ في جزيرة نيكومارورو؟ 1 حطام طيارتها 2 أشجار ضخمة جرفها البحر 3 صخور طبيعية",
-   "youtube": {
-    "long": "https://www.youtube.com/watch?v=iiYqMek4Y0U",
-    "short": "https://www.youtube.com/watch?v=4u54U6Jrz7U",
-    "jobs": [
-     "20261230-amelia-earhart-disappearance-long",
-     "20261230-amelia-earhart-disappearance-short"
-    ]
-   },
-   "buffer": [
-    "6b34ad54ee76f8b08e5991f2",
-    "6b34ad54929979eff7a6af38",
-    "6b34ad54131484acae5fa1da",
-    "6b34addbf825697b22a34826"
-   ],
-   "media_copies": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b34ad4487c7f094fe87c872"
-   ]
-  }
- ],
- "stories": [
-  {
-   "date": "2026-12-17",
-   "seed": 0,
-   "title": "إشارة من البحر",
-   "slug": "Signal From The Sea",
-   "ending": "غامضة مفتوحة",
-   "voice": "راوي",
-   "branch": "story-20261217-signal-from-the-sea",
-   "media_copies": [
-    "https://static.metricool.com/planner/202612/8875676-file-13183351350981814926.mp4"
-   ]
-  },
-  {
-   "date": "2026-12-18",
-   "seed": 1,
-   "title": "الناقة الشاردة",
-   "summary": "ولد في قرية طين بنجد سنة القحط يلحق ناقة غريبة بلا راعي، فتدله على بير قديمة مطمورة تنقذ القرية من الرحيل.",
-   "slug": "The Stray Camel",
-   "ending": "دافئة عاطفية",
-   "voice": "متكلم (أنا)",
-   "style": "aaj",
-   "branch": "story-20261218-the-stray-camel",
-   "metricool": [
-    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=7527483665423025674",
-    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=5805463293337880524",
-    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=7902545529823514357"
-   ],
-   "media_copies": [
-    "https://static.metricool.com/planner/202612/8875676-file-4496315395006122270.mp4"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "seed": 2,
-   "title": "الراكب الصامت",
-   "summary": "سوّاق تاكسي على طريق الدمام يركب معه شيبة ما يتكلم ويدفع بريالات عمرها خمسين سنة، ويتضح إنه جامع عملات كان يتابع مزاد بسماعة تحت شماغه.",
-   "slug": "The Silent Passenger",
-   "ending": "تفسير منطقي ذكي",
-   "voice": "مخاطَب (تخيّل إنك)",
-   "style": "qamar",
-   "branch": "story-20261219-the-silent-passenger",
-   "metricool": [
-    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-3899388793702562417",
-    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=1117977921135987421",
-    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=2744262738084841824"
-   ],
-   "media_copies": [
-    "https://static.metricool.com/planner/202612/8875676-file-6114449489465787621.mp4"
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "seed": 3,
-   "title": "غرامة الستين سنة",
-   "summary": "أمينة مكتبة في الأحساء تلقى كتاب مرجّع بعد ستين سنة وفيه ورقة باسمها، ويطلع المستعير شيبة كان خايف ستين سنة من أمينة المكتبة القديمة اللي اسمها منيرة بعد، والكتاب عنوانه «كيف تتغلب على خوفك».",
-   "slug": "The Sixty Year Fine",
-   "ending": "طريفة خفيفة",
-   "voice": "يبدأ من اللحظة الأخيرة ثم «قبل ثلاث أيام»",
-   "style": "jamr",
-   "branch": "story-20261220-the-sixty-year-fine-v3",
-   "metricool": [
-    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-4562982392227346166",
-    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=7600891191372892798",
-    "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-4895996128637794055"
-   ],
-   "media_copies": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2823f13bc763acbf489e02"
-   ],
-   "audio": "voice + light per-scene sfx (ambient bed removed at user request)",
-   "youtube": {
-    "url": "https://www.youtube.com/watch?v=Ebd4gtE7Zc8",
-    "via": "buffer (test)"
-   },
-   "buffer": [
-    "6b2824031ade8fa540b772a2",
-    "6b282405d041768ecbcf3118"
-   ],
-   "note": "Metricool posts failed (account limit); YouTube + Instagram published via Buffer on 2026-12-20 ~21:52"
-  },
-  {
-   "date": "2026-12-21",
-   "day_type": "regular",
-   "seed": 4,
-   "title": "خريطة اللولوة",
-   "summary": "غوّاص يرمي اللولو الصغير ويلقى لولوة عليها خريطة توصله لنخلة بيته، وتحتها جرّة فيها كل الحبّات اللي رماها؛ أمه جمعتها من سنين والنوخذة حفر لها الخريطة: القليل مع القليل كثير.",
-   "slug": "The Pearl Map",
-   "ending": "حكمة على طريقة حكايات الأجداد",
-   "voice": "راوي (كان فيه…)",
-   "style": "jamr",
-   "branch": "story-20261221-the-pearl-map",
-   "youtube": {
-    "url": "queued",
-    "job": "20261221-story-the-pearl-map"
-   },
-   "buffer": [
-    "6b28e22230e66d73ec7dacc4"
-   ],
-   "media_copies": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b28e21c421e2b642a98aab8"
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "day_type": "folk",
-   "seed": "folk",
-   "folk_seed": "F0",
-   "title": "صوت في النفود",
-   "summary": "قنّاص في النفود يسمع اسمه بعد المغرب بصوت أخوه، يلحق الصوت لين يلقى نار ودلّة حارّة وآثار نعاله هو حولها، وأخوه يقول ما طلع البر؛ ومن يومها يسمع اسمه كل مغرب وما يرد.",
-   "slug": "The Voice in the Nafud",
-   "ending": "غامضة مفتوحة",
-   "voice": "متكلم (أنا)",
-   "style": "jamr",
-   "branch": "story-20261222-the-voice-in-the-nafud",
-   "youtube": {
-    "url": "https://www.youtube.com/watch?v=Z8_OUCZjbcU",
-    "job": "20261222-story-the-voice-in-the-nafud"
-   },
-   "buffer": [
-    "6b2a34dba8dc0bdb3e6886a5",
-    "6b2a34dbc6965b7093bd221e"
-   ],
-   "media_copies": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2a34cf3bb9aa74b550e851"
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "day_type": "regular",
-   "seed": 5,
-   "title": "رواشين البلد",
-   "summary": "ساكن جديد في بيت قديم بجدة البلد يلقى الرواشين مفتوحة كل فجر إلا وحدة، ويطلع جاره الشيبة نجّارها القديم يفتحها بعصا من سطحه عشان الخشب يشم هوا البحر وما يتشقق، والمسكّرة تقابل شمس الضحى؛ ومن يومها يفتحونها سوا.",
-   "slug": "Rawashin of Al-Balad",
-   "ending": "دافئة عاطفية",
-   "voice": "مخاطَب (تخيّل إنك)",
-   "style": "jamr",
-   "branch": "story-20261223-rawashin-of-al-balad",
-   "x_question": "بيت قديم في جدة البلد… تسكّر رواشينه كل ليلة والباب بالمفتاح، والفجر تلقاها كلها مفتوحة إلا وحدة. وش تتوقع السبب؟ 1⃣ هوا البحر 2⃣ أحد يدخل البيت بالليل 3⃣ أحد يعرف سر الخشب 4⃣ شي ما له تفسير",
-   "youtube": {
-    "url": "https://www.youtube.com/watch?v=wjhIxjArm_o",
-    "job": "20261223-story-rawashin-of-al-balad"
-   },
-   "buffer": [
-    "6b2b8679bb9e79a598db8cd9",
-    "6b2b8679bb9e79a598db8cdb",
-    "6b2b867a97ccd0c07ede52b5",
-    "6b2b86f2d2c51bc3824e56fc"
-   ],
-   "media_copies": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2b866a1c069584ced44e80"
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "day_type": "folk",
-   "seed": "folk",
-   "folk_seed": "F1",
-   "title": "لا تشرب من بير مغطاة بحجر… والسبب ما توقعته!",
-   "summary": "ساجر تخرب سيارته في البر ويلقى بير مغطاة بحجر؛ ماها مالح، وتحت الحجر سهم محفور يدلّه على البير الحلوة: الشيبان يغطّون المالحة ويعلّمون على الحلوة.",
-   "slug": "The Covered Well",
-   "ending": "تفسير منطقي ذكي",
-   "voice": "يبدأ من اللحظة الأخيرة ثم «قبل ثلاث أيام»",
-   "style": "jamr",
-   "branch": "story-20261224-the-covered-well",
-   "x_question": "ليش تتوقع غطّوها؟ 1⃣ ماها فاسد أو مالح 2⃣ عشان ما يطيح فيها أحد 3⃣ يخبّون فيها شي 4⃣ يحفظونها للمحتاج",
-   "youtube": {
-    "url": "https://www.youtube.com/watch?v=SsaK95rPrFc",
-    "job": "20261224-story-the-covered-well"
-   },
-   "buffer": [
-    "6b2cd7b6f4651c6202e4f47d",
-    "6b2cd7b6f4651c6202e4f47f",
-    "6b2cd7b62880381f19443916",
-    "6b2cd82fcf4001168b64e522"
-   ],
-   "media_copies": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2cd7a6e38776fb6ffd81f2"
-   ]
-  },
-  {
-   "date": "2026-12-25",
-   "day_type": "part2",
-   "seed": "part2",
-   "part_of": "2026-12-22",
-   "title": "الصوت ناداه مرة ثانية… وأخوه جنبه! (الجزء الثاني)",
-   "summary": "سالم يرجع للنفود مع أخوه فهد، ومع المغرب يسمعون «يا سالم» بصوت فهد وفهد جنبه؛ يطلع شيبة صوته يشبه فهد ونعاله من نفس دكان القرية، وناقته اسمها سالم يناديها كل مغرب للعشا وما ترد.",
-   "slug": "The Voice in the Nafud Part Two",
-   "ending": "طريفة خفيفة",
-   "voice": "راوي (كان فيه…)",
-   "style": "jamr",
-   "branch": "story-20261225-the-voice-in-the-nafud-part-two",
-   "x_question": "سالم رجع للنفود ومعه أخوه فهد… ومع المغرب جاهم الصوت: يا سالم! بصوت فهد نفسه، وفهد واقف جنبه. مين تتوقع كان ينادي؟ 1 أحد يقلّد صوت فهد 2 صدى من ورا الطعس 3 شي ما له تفسير 4 أحد ينادي سالم ثاني",
-   "youtube": {
-    "url": "https://www.youtube.com/watch?v=LKaGK_ijimE",
-    "job": "20261225-story-the-voice-in-the-nafud-part-two"
-   },
-   "buffer": [
-    "6b2e2a4820526577bb4389a9",
-    "6b2e2a483b7750b7ea7961b7",
-    "6b2e2a482b0a871074bcb7bc",
-    "6b2e2ab720526577bb439d66"
-   ],
-   "media_copies": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2e2a381d8c8e1d2d3059a4"
-   ]
-  },
-  {
-   "date": "2026-12-26",
-   "day_type": "regular",
-   "seed": 6,
-   "title": "راعي في عسير صدّق راديو في مغارة… يذيع أخبار بكرة! #shorts",
-   "summary": "راعي في جبال عسير يسمع في مغارة راديو يذيع «أخبار بكرة» وينزل السيل في نفس الساعة، ويطلع المذيع العم ظافر: راعي قديم يقرا الغيم ويسجّل بصوته لأن الشباب يصدّقون الراديو أكثر من الشيبان؛ بكرة مكتوب في غيم اليوم.",
-   "slug": "Cave Radio",
-   "ending": "حكمة على طريقة حكايات الأجداد",
-   "voice": "متكلم (أنا)",
-   "style": "jamr",
-   "branch": "story-20261226-cave-radio",
-   "x_question": "راعي في جبال عسير دخل مغارة من المطر، وسمع راديو قديم يقول: «أخبار بكرة… سيل في الوادي العصر». والسما صافية! وش تسوي لو كنت مكانه؟ 1⃣ تهرّب الغنم لراس الجبل 2⃣ تقول خرافة وتكمّل يومك 3⃣ ترجع بالليل تشوف مين يذيع",
-   "youtube": {
-    "url": "https://www.youtube.com/watch?v=wTnLP6VZAsY",
-    "job": "20261226-story-cave-radio"
-   },
-   "buffer": [
-    "6b2f7a49b240e18b87da2f9e",
-    "6b2f7a513b7750b7eae77795",
-    "6b2f7a493b7750b7eae7772f",
-    "6b2f7ac76a8dfd2bf721cf4c"
-   ],
-   "media_copies": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2f7a36c070b81a60d3bdbb"
-   ]
-  },
-  {
-   "date": "2026-12-27",
-   "day_type": "folk",
-   "seed": "folk",
-   "folk_seed": "F2",
-   "title": "لا تطفي السراج في بيت الطين المهجور… والسبب شفته بعيني #shorts",
-   "summary": "مسافر يبات مع أخوه في بيت طين مهجور، يطفي السراج رغم التحذير، ويصحى يلقاه شغّال والباب مقفول من داخل… والراكب فوق الطعس كان يطالع البيت من أول لقطة.",
-   "slug": "The Mud House Lamp",
-   "ending": "غامضة مفتوحة",
-   "voice": "مخاطَب (تخيّل إنك)",
-   "style": "jamr",
-   "opening": "لا تطفي السراج في",
-   "kinds": [
-    "caravan",
-    "desert",
-    "jar",
-    "plain",
-    "ruins",
-    "title"
-   ],
-   "clue": "راكب ناقة واقف فوق الطعس جنب البيت في أول لقطة",
-   "branch": "story-20261227-the-mud-house-lamp",
-   "x_question": "سؤال الليلة 🤔 عاصفة رمل، وتبات في بيت طين مهجور من سنين… وفي الزاوية سراج شغّال وزيته مليان. شايب حذّرك: لا تطفيه. وش تسوي؟ 1⃣ تطفيه وتنام 2⃣ تخليه شغّال 3⃣ تطلع من البيت",
-   "youtube": {
-    "url": "https://www.youtube.com/watch?v=Mf0vqzRAxWU",
-    "job": "20261227-story-the-mud-house-lamp"
-   },
-   "buffer": [
-    "6b30cd3f3b7750b7ea6027bb",
-    "6b30cd40eecc05c0d3e0e22b",
-    "6b30cd40c0bef71c6920f00e",
-    "6b30cdb96a8dfd2bf79a974d"
-   ],
-   "media_copies": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b30cd2ca681f851eb632dd0"
-   ]
-  },
-  {
-   "date": "2026-12-28",
-   "day_type": "regular",
-   "seed": 7,
-   "title": "اشترى ساعة تمشي بالعكس… ورجّعت له دقيقة أنقذ فيها غريب! #shorts",
-   "summary": "مشعل يشتري من سوق الزل ساعة نحاس تمشي بالعكس وترجّع دقيقة، يستخدمها يوقّف صياد شايب قبل العاصفة، ويطلع الشايب صاحب الساعة الأصلي من الخيط الأزرق على مفتاحها",
-   "slug": "The Backward Clock",
-   "ending": "دافئة عاطفية",
-   "voice": "يبدأ من اللحظة الأخيرة ثم «قبل ثلاث أيام»",
-   "style": "jamr",
-   "opening": "بدقيقة وحدة أنقذ مشعل",
-   "kinds": [
-    "gears",
-    "library",
-    "sea",
-    "title"
-   ],
-   "clue": "مفتاح الساعة مربوط بخيط أزرق",
-   "branch": "story-20261228-the-backward-clock",
-   "x_question": "سؤال الليلة 🤔\nلقيت ساعة نحاس قديمة تمشي بالعكس، وكل ما تعبّيها ترجع لك دقيقة… دقيقة وحدة بس.\nوش بتسوي فيها؟\n1⃣ تصلّح غلطة سويتها\n2⃣ تنقذ غريب ما تعرفه\n3⃣ تخليها لوقت أصعب\nاكتب رقمك 👇 والقصة الساعة ٦:٣٠\n#سر_القصة #قصص",
-   "youtube": {
-    "url": "https://www.youtube.com/watch?v=WtpyG-__7rc",
-    "job": "20261228-story-the-backward-clock"
-   },
-   "buffer": [
-    "6b321da6c62895d0de59932a",
-    "6b321da771989f3988070b6f",
-    "6b321da7f9cc51f51ec29dad",
-    "6b321e225e47106afe556fba"
-   ],
-   "media_copies": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b321d97455aafac34179413"
-   ]
-  },
-  {
-   "date": "2026-12-29",
-   "day_type": "folk",
-   "seed": "folk",
-   "folk_seed": "F3",
-   "title": "لا تلتفت إذا سمعت خطوات وراك بالخلا… والسبب ما توقعته! #shorts",
-   "summary": "حمدان يرجّع الإبل مع المغيب ويسمع خطوات وراه، ما يلتفت بوصية جدته لين البيت، ويطلع وراه حوار ضايع لحق الإبل من البداية؛ والوصية عشان اللي يلتفت بالظلام يضيع الدرب.",
-   "slug": "Footsteps Behind Hamdan",
-   "ending": "تفسير منطقي ذكي",
-   "voice": "راوي (كان فيه…)",
-   "style": "jamr",
-   "opening": "لا تلتفت إذا سمعت",
-   "kinds": [
-    "caravan",
-    "desert",
-    "plain",
-    "space",
-    "title",
-    "village"
-   ],
-   "clue": "حوار صغير يمشي آخر الإبل في لقطة الرجوع",
-   "branch": "story-20261229-footsteps-behind-hamdan",
-   "x_question": "سؤال الليلة 🤔 ترجّع الإبل بالخلا مع المغيب، وتسمع خطوات وراك… توقف لا وقفت، وتمشي لا مشيت. الشيبان قالوا: لا تلتفت. وش تسوي؟ 1⃣ تلتفت وتشوف 2⃣ تكمّل لين البيت 3⃣ توقف وتنتظر",
-   "youtube": {
-    "url": "https://www.youtube.com/watch?v=Xd7xYPNizsE",
-    "job": "20261229-story-footsteps-behind-hamdan"
-   },
-   "buffer": [
-    "6b336eeb2e0f5d2fa0681df8",
-    "6b336ef42e0f5d2fa0682455",
-    "6b336eec13c76ae0622f6f58",
-    "6b33715c28d8733306f7187c"
-   ],
-   "media_copies": [
-    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b336ed8ad5661ec9cd77043"
-   ]
-  }
- ]
+  "note": "Published history of the channel سرّ القصة. The daily tasks read this to avoid repeats and append one entry after each publish.",
+  "episodes": [
+    {
+      "date": "2026-12-14",
+      "topic": "ماري سيليست",
+      "slug": "Mary Celeste",
+      "branch": "ep-001-mary-celeste"
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "مدينة إرم ذات العماد / أوبار المفقودة",
+      "slug": "Lost City of Ubar",
+      "branch": "ep-20261215-lost-city-of-ubar-v3"
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "حادثة ممر دياتلوف",
+      "slug": "Dyatlov Pass",
+      "branch": "ep-20261216-dyatlov-pass"
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "مستعمرة روانوك المفقودة",
+      "slug": "Roanoke Lost Colony",
+      "branch": "ep-20261217-roanoke-lost-colony",
+      "structure": "الحكاية",
+      "youtube_long": "https://www.youtube.com/watch?v=sVxy2EycODw",
+      "media_copies": [
+        "https://static.metricool.com/planner/202612/8875676-file-14807149099073825933.mp4",
+        "https://static.metricool.com/planner/202612/8875676-file-2215551707923760239.mp4"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "مخطوطة فوينتش",
+      "slug": "Voynich Manuscript",
+      "branch": "ep-20261218-voynich-manuscript",
+      "structure": "ملف القضية",
+      "hook": "سؤال مباشر",
+      "style": "qamar",
+      "prepared": "2026-12-17",
+      "media_copies": [
+        "https://static.metricool.com/planner/202612/8875676-file-5278298168007488837.mp4",
+        "https://static.metricool.com/planner/202612/8875676-file-3618154701614166494.mp4"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "topic": "الرحلة 19 ومثلث برمودا",
+      "slug": "Flight 19",
+      "branch": "ep-20261219-flight-19",
+      "structure": "ثلاثة أدلة",
+      "hook": "رقم صادم",
+      "style": "jamr",
+      "titles": {
+        "long": "٢٧ رجل اختفوا في ليلة وحدة… ثلاثة أدلة تكشف ما حدث | الرحلة 19 ومثلث برمودا",
+        "short": "طيارة الإنقاذ اللي اختفت هي بعد! الرحلة 19 #shorts"
+      },
+      "metricool": [
+        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-5032003852324093530",
+        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=7481431747360080690",
+        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=1091949929388196346",
+        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=5429262086138578962"
+      ],
+      "media_copies": [
+        "https://static.metricool.com/planner/202612/8875676-file-14587942004822679030.mp4",
+        "https://static.metricool.com/planner/202612/8875676-file-7825380500923999116.mp4"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "حفرة المال في جزيرة أوك",
+      "slug": "Oak Island Money Pit",
+      "branch": "ep-20261220-oak-island-money-pit",
+      "structure": "أسطورة أم حقيقة",
+      "hook": "تخيّل…",
+      "style": "dhahab",
+      "titles": {
+        "long": "حجر منقوش اختفى وحفرة تغرق… أسطورة ولا حقيقة؟ | حفرة المال في جزيرة أوك",
+        "short": "حجر الكنز اللي اختفى في محل تجليد كتب! #shorts"
+      },
+      "metricool": [
+        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=2886561359744024982",
+        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=5229693105749114959",
+        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=1130088157466085934",
+        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-1606349884173237117"
+      ],
+      "media_copies": [
+        "https://static.metricool.com/planner/202612/8875676-file-13951004270815713565.mp4",
+        "https://static.metricool.com/planner/202612/8875676-file-7560892646029978756.mp4"
+      ],
+      "note": "Metricool posts failed (account limit); YouTube long+short queued in yt-jobs (own API publisher)",
+      "youtube": {
+        "jobs": [
+          "20261220-oak-island-long",
+          "20261220-oak-island-short"
+        ]
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "topic": "آلة أنتيكيثيرا",
+      "slug": "Antikythera Mechanism",
+      "branch": "ep-20261221-antikythera-mechanism",
+      "structure": "ملف القضية",
+      "hook": "اقتباس من مصدر أصلي (شيشرون عن كرة أرخميدس)",
+      "style": "fayrouz",
+      "titles": {
+        "long": "جهاز من قبل الميلاد يتنبأ بالكسوف… مين صنعه؟ | آلة أنتيكيثيرا",
+        "short": "نزل يدوّر إسفنج… وطلع بأغرب جهاز في التاريخ #shorts"
+      },
+      "youtube": {
+        "long": "queued",
+        "short": "queued",
+        "jobs": [
+          "20261221-antikythera-mechanism-long",
+          "20261221-antikythera-mechanism-short"
+        ]
+      },
+      "buffer": [
+        "6b28cf88f2c012c1b7afd86d"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b28cf83be1551a467d50159"
+      ],
+      "note": "YouTube secrets not set: jobs pending. No TikTok channel in Buffer; Instagram reel scheduled 18:30."
+    },
+    {
+      "date": "2026-12-22",
+      "topic": "خطوط نازكا",
+      "slug": "Nazca Lines",
+      "branch": "ep-20261222-nazca-lines",
+      "structure": "الحكاية",
+      "hook": "سؤال مباشر للمشاهد (ليش ترسم شي ما تشوفه؟)",
+      "style": "aaj",
+      "titles": {
+        "long": "رسوم عملاقة في الصحراء… رسموها لمين؟ | خطوط نازكا",
+        "short": "شالوا الحجارة حجر حجر… ورسموا عنكبوت عملاق #shorts"
+      },
+      "youtube": {
+        "long": "https://www.youtube.com/watch?v=kV6sGIv35ak",
+        "short": "https://www.youtube.com/watch?v=5QNFTtHXQos",
+        "jobs": [
+          "20261222-nazca-lines-long",
+          "20261222-nazca-lines-short"
+        ]
+      },
+      "buffer": [
+        "6b2a23fdb3fbd43a63c18021"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2a23f44f9ef4be19a7c1f1"
+      ],
+      "note": "No TikTok channel in Buffer; Instagram reel scheduled 18:30. Pixabay returned 429 three times before succeeding on the third retry."
+    },
+    {
+      "date": "2026-12-23",
+      "topic": "إشارة \"واو!\"",
+      "slug": "The Wow Signal",
+      "branch": "ep-20261223-the-wow-signal",
+      "structure": "ثلاثة أدلة",
+      "hook": "تناقض (الكل يقول رسالة مشفّرة… بس الورقة الأصلية تقول قياس قوة)",
+      "style": "qamar",
+      "titles": {
+        "long": "٧٢ ثانية من الفضاء… وما تكررت أبدًا! | إشارة واو",
+        "short": "رمز 6EQUJ5 مو رسالة من الفضاء! #shorts"
+      },
+      "x_question": "وش أقرب تفسير لإشارة واو حسب أحدث دراسة؟ 1⃣ مذنّبان عابران 2⃣ سحابة هيدروجين أضاءتها ومضة نجم مغناطيسي 3⃣ رسالة من حضارة فضائية",
+      "youtube": {
+        "long": "https://www.youtube.com/watch?v=mJfPX1wWAFc",
+        "short": "https://www.youtube.com/watch?v=wv-FFcz5-UM",
+        "jobs": [
+          "20261223-the-wow-signal-long",
+          "20261223-the-wow-signal-short"
+        ]
+      },
+      "buffer": [
+        "6b2b7575f6bc72bf6649f222",
+        "6b2b757648f04fc05553ab7b",
+        "6b2b7576ee4f43813ef91ad8",
+        "6b2b75ed7cc3158b4d206f5b"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2b7569b7c0772934e25c17"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "topic": "بطارية بغداد",
+      "slug": "The Baghdad Battery",
+      "branch": "ep-20261224-the-baghdad-battery",
+      "structure": "أسطورة أم حقيقة",
+      "hook": "رقم صادم (جرّة طولها ١٥ سم عمرها قرابة ألفي سنة… أول بطارية؟)",
+      "style": "dhahab",
+      "titles": {
+        "long": "جرّبوها بعصير ليمون وطلعت كهرباء… بس هل هي بطارية؟ | بطارية بغداد",
+        "short": "عشر جرار وعصير ليمون… وطلعت كهرباء! #shorts"
+      },
+      "x_question": "وش كانت جرّة بغداد فعلًا حسب أقوى الأدلة؟ 1 بطارية لطلاء الفضة بالذهب 2 جرّة لحفظ لفائف مكتوبة 3 جهاز علاج بالكهرباء (الجواب: 2)",
+      "youtube": {
+        "long": "https://www.youtube.com/watch?v=OffKDnjUa-E",
+        "short": "https://www.youtube.com/watch?v=XTvlbN7toKU",
+        "jobs": [
+          "20261224-the-baghdad-battery-long",
+          "20261224-the-baghdad-battery-short"
+        ]
+      },
+      "buffer": [
+        "6b2cc4a7f4651c6202def4b6",
+        "6b2cc4a7f4651c6202def4bd",
+        "6b2cc4a8a67e7d5caa787000",
+        "6b2cc52df3f624c49fc50e0c"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2cc499a757e353b42776cc"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "topic": "صخور وادي الموت المتحركة (لغز انحل)",
+      "slug": "Sailing Stones of Death Valley",
+      "branch": "ep-20261225-sailing-stones-of-death-valley",
+      "structure": "ملف القضية",
+      "hook": "تخيّل… (قاع بحيرة جافة وصخرة وراها أثر بلا أقدام)",
+      "style": "aaj offset: 10",
+      "titles": {
+        "long": "صخور تمشي لحالها… والعلماء أخيراً صوّروها! | صخور وادي الموت المتحركة",
+        "short": "حط صخرة في الفريزر… عشان يحل لغز عمره قرن! #shorts"
+      },
+      "x_question": "وش اللي يحرّك صخور وادي الموت؟ 1 رياح بقوة الإعصار 2 جليد رقيق مع ريح خفيفة 3 مجال مغناطيسي",
+      "youtube": {
+        "long": "https://www.youtube.com/watch?v=JJW9poVJe6E",
+        "short": "https://www.youtube.com/watch?v=V3yMwj4wifM",
+        "jobs": [
+          "20261225-sailing-stones-of-death-valley-long",
+          "20261225-sailing-stones-of-death-valley-short"
+        ]
+      },
+      "buffer": [
+        "6b2e1624b153ef714d0fe559",
+        "6b2e1630b153ef714d0fe7ff",
+        "6b2e16306a8dfd2bf7ab824e",
+        "6b2e16b46a8dfd2bf7ab9ce5"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2e16181d8c8e1d2d30441a"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "topic": "انفجار تونغوسكا",
+      "slug": "Tunguska Event",
+      "branch": "ep-20261226-tunguska-event",
+      "structure": "الحكاية",
+      "hook": "اقتباس من مصدر أصلي (سيميونوف: «كأن قميصي ولّع»)",
+      "style": "qamar offset: 2",
+      "titles": {
+        "long": "انفجار طرح ملايين الشجر… وما ترك ولا حفرة! | انفجار تونغوسكا",
+        "short": "أشجار واقفة بلا أغصان… وكل اللي حولها طايح! #shorts"
+      },
+      "x_question": "ليش ما فيه حفرة؟ 1⃣ انفجر في الجو قبل يلمس الأرض 2⃣ الحفرة هي بحيرة تشيكو 3⃣ غاز انفجر من باطن الأرض",
+      "youtube": {
+        "long": "https://www.youtube.com/watch?v=hsouzFyhzgg",
+        "short": "https://www.youtube.com/watch?v=lggOTc2Sk-o",
+        "jobs": [
+          "20261226-tunguska-event-long",
+          "20261226-tunguska-event-short"
+        ]
+      },
+      "buffer": [
+        "6b2f65de73b72b98a4fffdfe",
+        "6b2f65df1190b2fe84e99bca",
+        "6b2f65df9150bd720a91a43c",
+        "6b2f66596a8dfd2bf71ac56b"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2f65d01f019993af970fec"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "topic": "تماثيل جزيرة الفصح",
+      "slug": "Easter Island Moai",
+      "branch": "ep-20261227-easter-island-moai",
+      "structure": "ثلاثة أدلة",
+      "hook": "سؤال مباشر للمشاهد (كيف تنقل صخرة بحجم بيت بلا عجلات؟) بعد تكرار خطّاف الشورت (١٨ شخص وثلاث حبال… والتمثال مشى)",
+      "style": "qamar offset: 16",
+      "titles": {
+        "long": "ثلاث حبال وتمثال وزنه ٤ أطنان… ومشى! | تماثيل جزيرة الفصح",
+        "short": "١٨ شخص وثلاث حبال… والتمثال مشى! #shorts"
+      },
+      "x_question": "حسب أقوى الأدلة، كيف نقلوا تماثيل جزيرة الفصح؟ 1 زلاجات خشب 2 جذوع تتدحرج 3 مشّوها واقفة بالحبال (الجواب: 3)",
+      "youtube": {
+        "long": "https://www.youtube.com/watch?v=oeyRAN_d4ns",
+        "short": "https://www.youtube.com/watch?v=ooKntueMvhY",
+        "jobs": [
+          "20261227-easter-island-moai-long",
+          "20261227-easter-island-moai-short"
+        ]
+      },
+      "buffer": [
+        "6b30bc21eecc05c0d3db64ca",
+        "6b30bc2208ffecf39ed18e81",
+        "6b30bc22b240e18b874c7a91",
+        "6b30bcaa08ffecf39ed1b945"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b30bc129da3e05b69437d80"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "topic": "ستونهنج",
+      "slug": "Stonehenge Stones",
+      "branch": "ep-20261228-stonehenge-stones",
+      "structure": "أسطورة أم حقيقة",
+      "hook": "تناقض (الكل يقول حجارة ستونهنج من مكان واحد… بس التحاليل تقول صخرة ٦ أطنان من اسكتلندا)",
+      "style": "fayrouz offset: 0",
+      "titles": {
+        "long": "صخرة ٦ أطنان جت من اسكتلندا… والأسطورة قالت ميرلين! | لغز ستونهنج",
+        "short": "صخرة ٦ أطنان في ستونهنج… أصلها من اسكتلندا! #shorts"
+      },
+      "x_question": "صخرة المذبح في قلب ستونهنج (٦ أطنان)… من وين جت؟ 1 ويلز 2 اسكتلندا 3 إيرلندا",
+      "youtube": {
+        "long": "https://www.youtube.com/watch?v=VWArwI4-mw0",
+        "short": "https://www.youtube.com/watch?v=liGRyu_IHHA",
+        "jobs": [
+          "20261228-stonehenge-stones-long",
+          "20261228-stonehenge-stones-short"
+        ]
+      },
+      "buffer": [
+        "6b320a78ff2c8162dac04dc0",
+        "6b320a78da623337d27fd102",
+        "6b320a787b4f623d92d06b3c",
+        "6b320b04d04507edc8d1738b"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b320a6b31d7481c3e9870ca"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "topic": "حراس منارة جزر فلانان",
+      "slug": "Flannan Isles Keepers",
+      "branch": "ep-20261229-flannan-isles-keepers",
+      "structure": "ملف القضية",
+      "hook": "رقم صادم (على ارتفاع ١١٠ أقدام فوق البحر… عوامة النجاة مقطوعة من حبالها) + خطّاف الشورت بالحرف في المشهد الثاني",
+      "style": "aaj offset: 17",
+      "titles": {
+        "long": "منارة مرتبة والسراج جاهز… والحراس الثلاثة اختفوا! | لغز جزر فلانان",
+        "short": "منارة مرتبة… والحراس الثلاثة اختفوا! #shorts"
+      },
+      "x_question": "وش أرجح تفسير لاختفاء حراس منارة فلانان حسب تقرير المفتش؟ 1 موجة ضخمة عند المرسى 2 هربوا بقارب 3 خلاف بينهم",
+      "youtube": {
+        "long": "https://www.youtube.com/watch?v=RFcUgAWNBO4",
+        "short": "https://www.youtube.com/watch?v=WsCeJ4zOB3Y",
+        "jobs": [
+          "20261229-flannan-isles-keepers-long",
+          "20261229-flannan-isles-keepers-short"
+        ]
+      },
+      "buffer": [
+        "6b335d2d28d8733306ef41f4",
+        "6b335d2e13c76ae06228582e",
+        "6b335d2e7cf40506c88317b6",
+        "6b335db2540cfa94438b32c5"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b335d1cad5661ec9cd755db"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "topic": "اختفاء أميليا إيرهارت",
+      "slug": "Amelia Earhart Disappearance",
+      "branch": "ep-20261230-amelia-earhart-disappearance",
+      "structure": "الحكاية",
+      "hook": "تخيّل… (راديو سفينة إتاسكا: لازم إننا فوقكم بس ما نشوفكم) + خطّاف الشورت بالحرف في المشهد الثاني (صورة سونار من قاع المحيط… شكلها طيارة بالضبط!)",
+      "style": "aaj offset: 27",
+      "titles": {
+        "long": "«إحنا فوقكم… وما نشوفكم» آخر رسالة قبل ما تختفي! | لغز أميليا إيرهارت",
+        "short": "صورة سونار شكلها طيارة… وطلعت صخرة! #shorts"
+      },
+      "x_question": "وش طلعت اللمعة اللي فحصتها بعثة أكتوبر ٢٠٢٦ في جزيرة نيكومارورو؟ 1 حطام طيارتها 2 أشجار ضخمة جرفها البحر 3 صخور طبيعية",
+      "youtube": {
+        "long": "https://www.youtube.com/watch?v=iiYqMek4Y0U",
+        "short": "https://www.youtube.com/watch?v=4u54U6Jrz7U",
+        "jobs": [
+          "20261230-amelia-earhart-disappearance-long",
+          "20261230-amelia-earhart-disappearance-short"
+        ]
+      },
+      "buffer": [
+        "6b34ad54ee76f8b08e5991f2",
+        "6b34ad54929979eff7a6af38",
+        "6b34ad54131484acae5fa1da",
+        "6b34addbf825697b22a34826"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b34ad4487c7f094fe87c872"
+      ]
+    }
+  ],
+  "stories": [
+    {
+      "date": "2026-12-17",
+      "seed": 0,
+      "title": "إشارة من البحر",
+      "slug": "Signal From The Sea",
+      "ending": "غامضة مفتوحة",
+      "voice": "راوي",
+      "branch": "story-20261217-signal-from-the-sea",
+      "media_copies": [
+        "https://static.metricool.com/planner/202612/8875676-file-13183351350981814926.mp4"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "seed": 1,
+      "title": "الناقة الشاردة",
+      "summary": "ولد في قرية طين بنجد سنة القحط يلحق ناقة غريبة بلا راعي، فتدله على بير قديمة مطمورة تنقذ القرية من الرحيل.",
+      "slug": "The Stray Camel",
+      "ending": "دافئة عاطفية",
+      "voice": "متكلم (أنا)",
+      "style": "aaj",
+      "branch": "story-20261218-the-stray-camel",
+      "metricool": [
+        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=7527483665423025674",
+        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=5805463293337880524",
+        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=7902545529823514357"
+      ],
+      "media_copies": [
+        "https://static.metricool.com/planner/202612/8875676-file-4496315395006122270.mp4"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "seed": 2,
+      "title": "الراكب الصامت",
+      "summary": "سوّاق تاكسي على طريق الدمام يركب معه شيبة ما يتكلم ويدفع بريالات عمرها خمسين سنة، ويتضح إنه جامع عملات كان يتابع مزاد بسماعة تحت شماغه.",
+      "slug": "The Silent Passenger",
+      "ending": "تفسير منطقي ذكي",
+      "voice": "مخاطَب (تخيّل إنك)",
+      "style": "qamar",
+      "branch": "story-20261219-the-silent-passenger",
+      "metricool": [
+        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-3899388793702562417",
+        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=1117977921135987421",
+        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=2744262738084841824"
+      ],
+      "media_copies": [
+        "https://static.metricool.com/planner/202612/8875676-file-6114449489465787621.mp4"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "seed": 3,
+      "title": "غرامة الستين سنة",
+      "summary": "أمينة مكتبة في الأحساء تلقى كتاب مرجّع بعد ستين سنة وفيه ورقة باسمها، ويطلع المستعير شيبة كان خايف ستين سنة من أمينة المكتبة القديمة اللي اسمها منيرة بعد، والكتاب عنوانه «كيف تتغلب على خوفك».",
+      "slug": "The Sixty Year Fine",
+      "ending": "طريفة خفيفة",
+      "voice": "يبدأ من اللحظة الأخيرة ثم «قبل ثلاث أيام»",
+      "style": "jamr",
+      "branch": "story-20261220-the-sixty-year-fine-v3",
+      "metricool": [
+        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-4562982392227346166",
+        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=7600891191372892798",
+        "https://app.metricool.com/planner/calendar?blogId=8875676&openWithPostUuid=-4895996128637794055"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2823f13bc763acbf489e02"
+      ],
+      "audio": "voice + light per-scene sfx (ambient bed removed at user request)",
+      "youtube": {
+        "url": "https://www.youtube.com/watch?v=Ebd4gtE7Zc8",
+        "via": "buffer (test)"
+      },
+      "buffer": [
+        "6b2824031ade8fa540b772a2",
+        "6b282405d041768ecbcf3118"
+      ],
+      "note": "Metricool posts failed (account limit); YouTube + Instagram published via Buffer on 2026-12-20 ~21:52"
+    },
+    {
+      "date": "2026-12-21",
+      "day_type": "regular",
+      "seed": 4,
+      "title": "خريطة اللولوة",
+      "summary": "غوّاص يرمي اللولو الصغير ويلقى لولوة عليها خريطة توصله لنخلة بيته، وتحتها جرّة فيها كل الحبّات اللي رماها؛ أمه جمعتها من سنين والنوخذة حفر لها الخريطة: القليل مع القليل كثير.",
+      "slug": "The Pearl Map",
+      "ending": "حكمة على طريقة حكايات الأجداد",
+      "voice": "راوي (كان فيه…)",
+      "style": "jamr",
+      "branch": "story-20261221-the-pearl-map",
+      "youtube": {
+        "url": "queued",
+        "job": "20261221-story-the-pearl-map"
+      },
+      "buffer": [
+        "6b28e22230e66d73ec7dacc4"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b28e21c421e2b642a98aab8"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "day_type": "folk",
+      "seed": "folk",
+      "folk_seed": "F0",
+      "title": "صوت في النفود",
+      "summary": "قنّاص في النفود يسمع اسمه بعد المغرب بصوت أخوه، يلحق الصوت لين يلقى نار ودلّة حارّة وآثار نعاله هو حولها، وأخوه يقول ما طلع البر؛ ومن يومها يسمع اسمه كل مغرب وما يرد.",
+      "slug": "The Voice in the Nafud",
+      "ending": "غامضة مفتوحة",
+      "voice": "متكلم (أنا)",
+      "style": "jamr",
+      "branch": "story-20261222-the-voice-in-the-nafud",
+      "youtube": {
+        "url": "https://www.youtube.com/watch?v=Z8_OUCZjbcU",
+        "job": "20261222-story-the-voice-in-the-nafud"
+      },
+      "buffer": [
+        "6b2a34dba8dc0bdb3e6886a5",
+        "6b2a34dbc6965b7093bd221e"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2a34cf3bb9aa74b550e851"
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "day_type": "regular",
+      "seed": 5,
+      "title": "رواشين البلد",
+      "summary": "ساكن جديد في بيت قديم بجدة البلد يلقى الرواشين مفتوحة كل فجر إلا وحدة، ويطلع جاره الشيبة نجّارها القديم يفتحها بعصا من سطحه عشان الخشب يشم هوا البحر وما يتشقق، والمسكّرة تقابل شمس الضحى؛ ومن يومها يفتحونها سوا.",
+      "slug": "Rawashin of Al-Balad",
+      "ending": "دافئة عاطفية",
+      "voice": "مخاطَب (تخيّل إنك)",
+      "style": "jamr",
+      "branch": "story-20261223-rawashin-of-al-balad",
+      "x_question": "بيت قديم في جدة البلد… تسكّر رواشينه كل ليلة والباب بالمفتاح، والفجر تلقاها كلها مفتوحة إلا وحدة. وش تتوقع السبب؟ 1⃣ هوا البحر 2⃣ أحد يدخل البيت بالليل 3⃣ أحد يعرف سر الخشب 4⃣ شي ما له تفسير",
+      "youtube": {
+        "url": "https://www.youtube.com/watch?v=wjhIxjArm_o",
+        "job": "20261223-story-rawashin-of-al-balad"
+      },
+      "buffer": [
+        "6b2b8679bb9e79a598db8cd9",
+        "6b2b8679bb9e79a598db8cdb",
+        "6b2b867a97ccd0c07ede52b5",
+        "6b2b86f2d2c51bc3824e56fc"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2b866a1c069584ced44e80"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "day_type": "folk",
+      "seed": "folk",
+      "folk_seed": "F1",
+      "title": "لا تشرب من بير مغطاة بحجر… والسبب ما توقعته!",
+      "summary": "ساجر تخرب سيارته في البر ويلقى بير مغطاة بحجر؛ ماها مالح، وتحت الحجر سهم محفور يدلّه على البير الحلوة: الشيبان يغطّون المالحة ويعلّمون على الحلوة.",
+      "slug": "The Covered Well",
+      "ending": "تفسير منطقي ذكي",
+      "voice": "يبدأ من اللحظة الأخيرة ثم «قبل ثلاث أيام»",
+      "style": "jamr",
+      "branch": "story-20261224-the-covered-well",
+      "x_question": "ليش تتوقع غطّوها؟ 1⃣ ماها فاسد أو مالح 2⃣ عشان ما يطيح فيها أحد 3⃣ يخبّون فيها شي 4⃣ يحفظونها للمحتاج",
+      "youtube": {
+        "url": "https://www.youtube.com/watch?v=SsaK95rPrFc",
+        "job": "20261224-story-the-covered-well"
+      },
+      "buffer": [
+        "6b2cd7b6f4651c6202e4f47d",
+        "6b2cd7b6f4651c6202e4f47f",
+        "6b2cd7b62880381f19443916",
+        "6b2cd82fcf4001168b64e522"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2cd7a6e38776fb6ffd81f2"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "day_type": "part2",
+      "seed": "part2",
+      "part_of": "2026-12-22",
+      "title": "الصوت ناداه مرة ثانية… وأخوه جنبه! (الجزء الثاني)",
+      "summary": "سالم يرجع للنفود مع أخوه فهد، ومع المغرب يسمعون «يا سالم» بصوت فهد وفهد جنبه؛ يطلع شيبة صوته يشبه فهد ونعاله من نفس دكان القرية، وناقته اسمها سالم يناديها كل مغرب للعشا وما ترد.",
+      "slug": "The Voice in the Nafud Part Two",
+      "ending": "طريفة خفيفة",
+      "voice": "راوي (كان فيه…)",
+      "style": "jamr",
+      "branch": "story-20261225-the-voice-in-the-nafud-part-two",
+      "x_question": "سالم رجع للنفود ومعه أخوه فهد… ومع المغرب جاهم الصوت: يا سالم! بصوت فهد نفسه، وفهد واقف جنبه. مين تتوقع كان ينادي؟ 1 أحد يقلّد صوت فهد 2 صدى من ورا الطعس 3 شي ما له تفسير 4 أحد ينادي سالم ثاني",
+      "youtube": {
+        "url": "https://www.youtube.com/watch?v=LKaGK_ijimE",
+        "job": "20261225-story-the-voice-in-the-nafud-part-two"
+      },
+      "buffer": [
+        "6b2e2a4820526577bb4389a9",
+        "6b2e2a483b7750b7ea7961b7",
+        "6b2e2a482b0a871074bcb7bc",
+        "6b2e2ab720526577bb439d66"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2e2a381d8c8e1d2d3059a4"
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "day_type": "regular",
+      "seed": 6,
+      "title": "راعي في عسير صدّق راديو في مغارة… يذيع أخبار بكرة! #shorts",
+      "summary": "راعي في جبال عسير يسمع في مغارة راديو يذيع «أخبار بكرة» وينزل السيل في نفس الساعة، ويطلع المذيع العم ظافر: راعي قديم يقرا الغيم ويسجّل بصوته لأن الشباب يصدّقون الراديو أكثر من الشيبان؛ بكرة مكتوب في غيم اليوم.",
+      "slug": "Cave Radio",
+      "ending": "حكمة على طريقة حكايات الأجداد",
+      "voice": "متكلم (أنا)",
+      "style": "jamr",
+      "branch": "story-20261226-cave-radio",
+      "x_question": "راعي في جبال عسير دخل مغارة من المطر، وسمع راديو قديم يقول: «أخبار بكرة… سيل في الوادي العصر». والسما صافية! وش تسوي لو كنت مكانه؟ 1⃣ تهرّب الغنم لراس الجبل 2⃣ تقول خرافة وتكمّل يومك 3⃣ ترجع بالليل تشوف مين يذيع",
+      "youtube": {
+        "url": "https://www.youtube.com/watch?v=wTnLP6VZAsY",
+        "job": "20261226-story-cave-radio"
+      },
+      "buffer": [
+        "6b2f7a49b240e18b87da2f9e",
+        "6b2f7a513b7750b7eae77795",
+        "6b2f7a493b7750b7eae7772f",
+        "6b2f7ac76a8dfd2bf721cf4c"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b2f7a36c070b81a60d3bdbb"
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "day_type": "folk",
+      "seed": "folk",
+      "folk_seed": "F2",
+      "title": "لا تطفي السراج في بيت الطين المهجور… والسبب شفته بعيني #shorts",
+      "summary": "مسافر يبات مع أخوه في بيت طين مهجور، يطفي السراج رغم التحذير، ويصحى يلقاه شغّال والباب مقفول من داخل… والراكب فوق الطعس كان يطالع البيت من أول لقطة.",
+      "slug": "The Mud House Lamp",
+      "ending": "غامضة مفتوحة",
+      "voice": "مخاطَب (تخيّل إنك)",
+      "style": "jamr",
+      "opening": "لا تطفي السراج في",
+      "kinds": [
+        "caravan",
+        "desert",
+        "jar",
+        "plain",
+        "ruins",
+        "title"
+      ],
+      "clue": "راكب ناقة واقف فوق الطعس جنب البيت في أول لقطة",
+      "branch": "story-20261227-the-mud-house-lamp",
+      "x_question": "سؤال الليلة 🤔 عاصفة رمل، وتبات في بيت طين مهجور من سنين… وفي الزاوية سراج شغّال وزيته مليان. شايب حذّرك: لا تطفيه. وش تسوي؟ 1⃣ تطفيه وتنام 2⃣ تخليه شغّال 3⃣ تطلع من البيت",
+      "youtube": {
+        "url": "https://www.youtube.com/watch?v=Mf0vqzRAxWU",
+        "job": "20261227-story-the-mud-house-lamp"
+      },
+      "buffer": [
+        "6b30cd3f3b7750b7ea6027bb",
+        "6b30cd40eecc05c0d3e0e22b",
+        "6b30cd40c0bef71c6920f00e",
+        "6b30cdb96a8dfd2bf79a974d"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b30cd2ca681f851eb632dd0"
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "day_type": "regular",
+      "seed": 7,
+      "title": "اشترى ساعة تمشي بالعكس… ورجّعت له دقيقة أنقذ فيها غريب! #shorts",
+      "summary": "مشعل يشتري من سوق الزل ساعة نحاس تمشي بالعكس وترجّع دقيقة، يستخدمها يوقّف صياد شايب قبل العاصفة، ويطلع الشايب صاحب الساعة الأصلي من الخيط الأزرق على مفتاحها",
+      "slug": "The Backward Clock",
+      "ending": "دافئة عاطفية",
+      "voice": "يبدأ من اللحظة الأخيرة ثم «قبل ثلاث أيام»",
+      "style": "jamr",
+      "opening": "بدقيقة وحدة أنقذ مشعل",
+      "kinds": [
+        "gears",
+        "library",
+        "sea",
+        "title"
+      ],
+      "clue": "مفتاح الساعة مربوط بخيط أزرق",
+      "branch": "story-20261228-the-backward-clock",
+      "x_question": "سؤال الليلة 🤔\nلقيت ساعة نحاس قديمة تمشي بالعكس، وكل ما تعبّيها ترجع لك دقيقة… دقيقة وحدة بس.\nوش بتسوي فيها؟\n1⃣ تصلّح غلطة سويتها\n2⃣ تنقذ غريب ما تعرفه\n3⃣ تخليها لوقت أصعب\nاكتب رقمك 👇 والقصة الساعة ٦:٣٠\n#سر_القصة #قصص",
+      "youtube": {
+        "url": "https://www.youtube.com/watch?v=WtpyG-__7rc",
+        "job": "20261228-story-the-backward-clock"
+      },
+      "buffer": [
+        "6b321da6c62895d0de59932a",
+        "6b321da771989f3988070b6f",
+        "6b321da7f9cc51f51ec29dad",
+        "6b321e225e47106afe556fba"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b321d97455aafac34179413"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "day_type": "folk",
+      "seed": "folk",
+      "folk_seed": "F3",
+      "title": "لا تلتفت إذا سمعت خطوات وراك بالخلا… والسبب ما توقعته! #shorts",
+      "summary": "حمدان يرجّع الإبل مع المغيب ويسمع خطوات وراه، ما يلتفت بوصية جدته لين البيت، ويطلع وراه حوار ضايع لحق الإبل من البداية؛ والوصية عشان اللي يلتفت بالظلام يضيع الدرب.",
+      "slug": "Footsteps Behind Hamdan",
+      "ending": "تفسير منطقي ذكي",
+      "voice": "راوي (كان فيه…)",
+      "style": "jamr",
+      "opening": "لا تلتفت إذا سمعت",
+      "kinds": [
+        "caravan",
+        "desert",
+        "plain",
+        "space",
+        "title",
+        "village"
+      ],
+      "clue": "حوار صغير يمشي آخر الإبل في لقطة الرجوع",
+      "branch": "story-20261229-footsteps-behind-hamdan",
+      "x_question": "سؤال الليلة 🤔 ترجّع الإبل بالخلا مع المغيب، وتسمع خطوات وراك… توقف لا وقفت، وتمشي لا مشيت. الشيبان قالوا: لا تلتفت. وش تسوي؟ 1⃣ تلتفت وتشوف 2⃣ تكمّل لين البيت 3⃣ توقف وتنتظر",
+      "youtube": {
+        "url": "https://www.youtube.com/watch?v=Xd7xYPNizsE",
+        "job": "20261229-story-footsteps-behind-hamdan"
+      },
+      "buffer": [
+        "6b336eeb2e0f5d2fa0681df8",
+        "6b336ef42e0f5d2fa0682455",
+        "6b336eec13c76ae0622f6f58",
+        "6b33715c28d8733306f7187c"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b336ed8ad5661ec9cd77043"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "day_type": "regular",
+      "seed": 8,
+      "title": "دليل أربعين سنة لحق أثر يمشي قدامه بخطوة… وطلع أثره هو! #shorts",
+      "summary": "الدليل مبارك يروح يجمع حطب مع المغيب ويلحق أثر يمشي قدامه بخطوة طول الليل، لين يشوف نجم الجدي ثابت ويعرف إنه يلف في دايرة والأثر أثره، وناره كانت ورا نفس الطعس ولفّ حولها عشر مرات.",
+      "slug": "Footprints One Step Ahead",
+      "ending": "طريفة خفيفة",
+      "voice": "متكلم (أنا)",
+      "style": "jamr",
+      "opening": "دليل أربعين سنة وذيك",
+      "kinds": [
+        "desert",
+        "plain",
+        "space",
+        "title"
+      ],
+      "clue": "وهج نار بعيد يسار الحطّاب",
+      "branch": "story-20261230-footprints-one-step-ahead",
+      "x_question": "سؤال الليلة 🤔\nدليل خبير بالربع الخالي، الريح مسحت دربه، وقدامه أثر أقدام جديد… كل ما أسرع أسرع، وكل ما وقف وقف.\nوش تسوي لو كنت مكانه؟\n1⃣ تلحق الأثر\n2⃣ ترفع راسك لنجم الجدي\n3⃣ توقف مكانك لين الفجر\nاكتب رقمك 👇 والقصة الساعة ٦:٣٠\n#سر_القصة #قصص",
+      "youtube": {
+        "url": "https://www.youtube.com/watch?v=dH9U4Z5Pgck",
+        "job": "20261230-story-footprints-one-step-ahead"
+      },
+      "buffer": [
+        "6b34c0de131484acae6779c9",
+        "6b34c0e9f825697b22ab4571",
+        "6b34c0df83506ddadd2a9ebb",
+        "6b34c155929979eff7aee596"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b34c0cbc33234a7c7a0b3db"
+      ]
+    }
+  ]
 }
