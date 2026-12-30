@@ -370,6 +370,37 @@
    "media_copies": [
     "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b335d1cad5661ec9cd755db"
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "اختفاء أميليا إيرهارت",
+   "slug": "Amelia Earhart Disappearance",
+   "branch": "ep-20261230-amelia-earhart-disappearance",
+   "structure": "الحكاية",
+   "hook": "تخيّل… (راديو سفينة إتاسكا: لازم إننا فوقكم بس ما نشوفكم) + خطّاف الشورت بالحرف في المشهد الثاني (صورة سونار من قاع المحيط… شكلها طيارة بالضبط!)",
+   "style": "aaj offset: 27",
+   "titles": {
+    "long": "«إحنا فوقكم… وما نشوفكم» آخر رسالة قبل ما تختفي! | لغز أميليا إيرهارت",
+    "short": "صورة سونار شكلها طيارة… وطلعت صخرة! #shorts"
+   },
+   "x_question": "وش طلعت اللمعة اللي فحصتها بعثة أكتوبر ٢٠٢٦ في جزيرة نيكومارورو؟ 1 حطام طيارتها 2 أشجار ضخمة جرفها البحر 3 صخور طبيعية",
+   "youtube": {
+    "long": "https://www.youtube.com/watch?v=iiYqMek4Y0U",
+    "short": "https://www.youtube.com/watch?v=4u54U6Jrz7U",
+    "jobs": [
+     "20261230-amelia-earhart-disappearance-long",
+     "20261230-amelia-earhart-disappearance-short"
+    ]
+   },
+   "buffer": [
+    "6b34ad54ee76f8b08e5991f2",
+    "6b34ad54929979eff7a6af38",
+    "6b34ad54131484acae5fa1da",
+    "6b34addbf825697b22a34826"
+   ],
+   "media_copies": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b34ad4487c7f094fe87c872"
+   ]
   }
  ],
  "stories": [
