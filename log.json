@@ -401,6 +401,37 @@
       "media_copies": [
         "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b34ad4487c7f094fe87c872"
       ]
+    },
+    {
+      "date": "2026-12-31",
+      "topic": "مصير مكتبة الإسكندرية",
+      "slug": "Library of Alexandria",
+      "branch": "ep-20261231-library-of-alexandria",
+      "structure": "ثلاثة أدلة",
+      "hook": "اقتباس من مصدر أصلي (سينيكا: «أربعون ألف كتاب احترقت في الإسكندرية») + خطّاف الشورت بالحرف في المشهد الثاني (استلف كتب أثينا… وما رجّعها!)",
+      "style": "fayrouz offset: 13",
+      "titles": {
+        "long": "استلف كتب أثينا وما رجّعها… وش صار لمكتبته؟ | مكتبة الإسكندرية",
+        "short": "ملك استلف كتب أثينا… وما رجّعها! #shorts"
+      },
+      "x_question": "حسب الأدلة، وش أكثر شي أنهى مكتبة الإسكندرية؟ 1⃣ حريق يوليوس قيصر 2⃣ طرد العلماء والإهمال على مدى قرون 3⃣ حرب أورليان وزنوبيا",
+      "youtube": {
+        "long": "https://www.youtube.com/watch?v=_h6LgJVlaDE",
+        "short": "https://www.youtube.com/watch?v=HY8dz_K8gvw",
+        "jobs": [
+          "20261231-library-of-alexandria-long",
+          "20261231-library-of-alexandria-short"
+        ]
+      },
+      "buffer": [
+        "6b35fe5c5871fb99d5b893fd",
+        "6b35fe5c0ddb17bb3e486328",
+        "6b35fe5dbb0f54f22db8bee5",
+        "6b35fee4066df54c82eded78"
+      ],
+      "media_copies": [
+        "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b35fe4c9f76bf9ccc5509a6"
+      ]
     }
   ],
   "stories": [
