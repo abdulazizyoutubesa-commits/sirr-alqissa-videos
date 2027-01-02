@@ -940,6 +940,41 @@
    "media_copies": [
     "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b37634272f9a1108d00cfb6"
    ]
+  },
+  {
+   "date": "2027-01-02",
+   "day_type": "regular",
+   "seed": 9,
+   "title": "رمت ورقة في صندوق بريد معطّل… وجاها رد من سنة ١٩٨٥! #shorts",
+   "summary": "ريم ترمي ورقة تمزح في صندوق بريد معطّل عند بيت جدتها نورة ويجيها رد مختوم ١٩٨٥ من بنت اسمها نوّار، وتكتشف إن جدتها هي اللي تكتب بصوتها وهي صغيرة؛ والمفتاح «الضايع» كان على دفتر الجدة من البداية، فترد ريم: كمّلي يا نوّار.",
+   "slug": "The Green Mailbox",
+   "ending": "دافئة عاطفية",
+   "voice": "راوي (كان فيه…)",
+   "style": "jamr",
+   "opening": "ورقة بصندوق معط ل",
+   "kinds": [
+    "log",
+    "plain",
+    "space",
+    "title",
+    "village"
+   ],
+   "clue": "مفتاح نحاسي صغير على دفتر الجدة المفتوح",
+   "branch": "story-20270102-the-green-mailbox",
+   "x_question": "سؤال الليلة 🤔 بنت ترمي ورقة تمزح في صندوق بريد حديد معطّل عند بيت جدتها… والصبح تلقى فيه ظرف أصفر مختوم سنة ١٩٨٥. وش تسوي لو كنت مكانها؟ 1⃣ ترد على الرسالة 2⃣ تسأل جدتها 3⃣ تقفل الصندوق وتنسى",
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=NobImVTkqpU",
+    "job": "20270102-story-the-green-mailbox"
+   },
+   "buffer": [
+    "6b38b4f25871fb99d5e142cf",
+    "6b38b4f37dc5efb273b1b908",
+    "6b38b4f35491fab3509b736a",
+    "6b38b5775491fab3509b9c66"
+   ],
+   "media_copies": [
+    "https://buffer-media-uploads.s3.amazonaws.com/6b2821e8b5a1b53468806a94/6b38b4df28e81da6694d83d9"
+   ]
   }
  ]
 }
